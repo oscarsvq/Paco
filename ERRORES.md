@@ -23,5 +23,13 @@ Errores resueltos en este proyecto. Consultar antes de tocar los datos o la guí
 - **Contexto:** despliegue con Vercel CLI 65.15.0 desde Windows.
 - **Error:** `EPERM: operation not permitted, symlink ... @emnapi\core`.
 - **Causa raíz:** la CLI crea enlaces simbólicos en su caché y Windows no lo permite sin privilegios.
-- **Solución:** compilar en Vercel con `vercel deploy --prod` o con un push a `main`. `SITE_URL` y `PUBLIC_DEMO` están guardadas en el proyecto de Vercel.
-- **Regla aprendida:** no usar `--prebuilt` en este equipo; las variables de compilación van en el proyecto, no en la línea de comandos.
+- **Solución:** compilar en Vercel con `vercel deploy --prod` o con un push a `main`.
+- **Regla aprendida:** no usar `--prebuilt` en este equipo.
+
+## 2026-12-29: Un proyecto de Vercel ya conectado al repositorio publicó la web con URLs de `localhost`
+
+- **Contexto:** `Paco` ya estaba conectado al proyecto `paco` (`camaradecomerciodeecuador.vercel.app`) y cada push lo actualiza.
+- **Error:** canonical y Open Graph apuntaban a `http://localhost:4321`.
+- **Causa raíz:** el dominio dependía de `SITE_URL`, que solo existía en el otro proyecto, y no se comprobó qué despliegues tenía el repositorio antes de subir.
+- **Solución:** `astro.config.mjs` usa `VERCEL_PROJECT_PRODUCTION_URL` y el noindex depende de `site.aviso`.
+- **Regla aprendida:** antes de subir a `main`, mirar los estados del último commit en GitHub: dicen qué proyectos publica ese push.

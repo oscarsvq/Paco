@@ -27,6 +27,8 @@ Requiere Node 22.22 o superior.
 
 ## Publicar
 
-Compilar con `SITE_URL=https://dominio` para que el mapa del sitio y las URLs canónicas sean correctos. Mientras sea propuesta, `vercel.json` envía `X-Robots-Tag: noindex`; hay que retirarlo al publicar la web definitiva.
+Cada push a `main` publica la web en los proyectos de Vercel conectados al repositorio. El dominio se toma de Vercel; en otro alojamiento, compilar con `SITE_URL=https://dominio`.
+
+Mientras sea una propuesta, no aparece en buscadores. Al publicar la definitiva: poner `aviso: null` y retirar `X-Robots-Tag` de `vercel.json`.
 
 `index.html` y `quienes-somos.html`, en la raíz, son la primera versión de la propuesta. La web actual no los usa.

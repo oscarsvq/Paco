@@ -3,9 +3,11 @@ import { defineConfig } from 'astro/config';
 import tailwindcss from '@tailwindcss/vite';
 import sitemap from '@astrojs/sitemap';
 
+// URLs absolutas (canonical, OG, sitemap): Vercel informa del dominio de producción de cada proyecto; SITE_URL lo sustituye.
+const { SITE_URL, VERCEL_PROJECT_PRODUCTION_URL: dominioVercel } = process.env;
+
 export default defineConfig({
-  // SITE_URL fija las URLs absolutas (canonical, OG, sitemap) del dominio donde se publique.
-  site: process.env.SITE_URL ?? 'http://localhost:4321',
+  site: SITE_URL ?? (dominioVercel ? `https://${dominioVercel}` : 'http://localhost:4321'),
   output: 'static',
   trailingSlash: 'never',
   build: { format: 'file' },

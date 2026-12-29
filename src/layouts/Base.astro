@@ -34,8 +34,8 @@ const serializar = (ld: Record<string, unknown>): string =>
     <title>{tituloCompleto}</title>
     <meta name="description" content={description} />
     <link rel="canonical" href={canonical} />
-    {/* Mientras sea demo no se indexa. Al publicar: quitar PUBLIC_DEMO y la cabecera X-Robots-Tag de vercel.json. */}
-    {(noindex || import.meta.env.PUBLIC_DEMO === 'true') && <meta name="robots" content="noindex, nofollow" />}
+    {/* Mientras sea una propuesta no se indexa. Al publicar: `aviso: null` y quitar X-Robots-Tag de vercel.json. */}
+    {(noindex || site.aviso) && <meta name="robots" content="noindex, nofollow" />}
     <meta name="theme-color" content="#ffd400" />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <link rel="sitemap" href="/sitemap-index.xml" />
