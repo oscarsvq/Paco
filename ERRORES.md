@@ -17,3 +17,11 @@ Errores resueltos en este proyecto. Consultar antes de tocar los datos o la guí
 - **Causa raíz:** webs que pintan el contacto con JavaScript, bloquean peticiones automáticas o tienen el certificado caducado.
 - **Solución:** abrir en el navegador las que lista el script. El 29/12/2026 se revisaron todas y se retiró una empresa cuyo dominio no respondía.
 - **Regla aprendida:** la salida del script es una lista de revisión, no de borrado.
+
+## 2026-12-29: `vercel build` falla en Windows al crear enlaces simbólicos
+
+- **Contexto:** despliegue con Vercel CLI 65.15.0 desde Windows.
+- **Error:** `EPERM: operation not permitted, symlink ... @emnapi\core`.
+- **Causa raíz:** la CLI crea enlaces simbólicos en su caché y Windows no lo permite sin privilegios.
+- **Solución:** compilar en Vercel con `vercel deploy --prod` o con un push a `main`. `SITE_URL` y `PUBLIC_DEMO` están guardadas en el proyecto de Vercel.
+- **Regla aprendida:** no usar `--prebuilt` en este equipo; las variables de compilación van en el proyecto, no en la línea de comandos.
