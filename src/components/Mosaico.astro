@@ -1,0 +1,22 @@
+---
+import TarjetaProducto from '@/components/TarjetaProducto.astro';
+import { obtenerProductos } from '@/data/catalogo';
+
+const productos = await obtenerProductos();
+// Las piezas anchas cuadran las filas: 16 celdas en dos columnas (móvil) y en cuatro (escritorio).
+const FORMA: Record<string, string> = {
+  banano: 'col-span-2 row-span-2',
+  flores: 'lg:col-span-2',
+  'paja-toquilla': 'col-span-2 lg:col-span-1',
+};
+---
+
+<ul class="grid auto-rows-[13rem] grid-cols-2 gap-2.5 sm:auto-rows-[17.5rem] sm:gap-4 lg:grid-cols-4">
+  {
+    productos.map((producto) => (
+      <li class={FORMA[producto.id]}>
+        <TarjetaProducto producto={producto} class="h-full" sizes={producto.id === 'banano' ? '(min-width: 1024px) 50vw, 100vw' : undefined} />
+      </li>
+    ))
+  }
+</ul>

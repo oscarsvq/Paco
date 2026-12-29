@@ -1,0 +1,172 @@
+{
+  "nombre": "Sombreros de paja toquilla",
+  "nombreCorto": "Paja toquilla",
+  "resumen": "Sombreros tejidos a mano con paja toquilla en Cuenca, Montecristi y el Cañar, y artesanías asociadas, para mayoristas y marcas.",
+  "descripcion": [
+    "El sombrero de paja toquilla, conocido fuera de Ecuador como panamá, se teje a mano con la fibra de la planta Carludovica palmata. Los centros de producción son Cuenca y su región, en el sur de la Sierra, y Montecristi, en Manabí, donde se hacen los tejidos más finos. La UNESCO inscribió este tejido en 2012.",
+    "Las casas exportadoras de Cuenca trabajan con tejedoras del Azuay y del Cañar y atienden a mayoristas, sombrererías y marcas con modelos propios o de marca privada. En Montecristi se compran sombreros de grado fino y superfino, y cascos sin acabar. También hay artesanías asociadas, como carteras tejidas con la misma fibra."
+  ],
+  "zona": "sierra",
+  "altitud": null,
+  "provincias": [
+    "Azuay",
+    "Cañar",
+    "Manabí",
+    "Santa Elena"
+  ],
+  "variedades": [
+    "Sombrero de Cuenca (llano, brisa)",
+    "Sombrero Montecristi fino y superfino",
+    "Sombrero de paño fino",
+    "Cascos de sombrero sin acabar",
+    "Carteras y bolsos de paja toquilla"
+  ],
+  "formatos": [
+    "Sombreros terminados por unidades",
+    "Pedidos mayoristas desde 15 piezas",
+    "Marca privada y diseño a medida",
+    "Cascos sin ahormar para acabado en destino"
+  ],
+  "temporada": "Todo el año; el tejido fino de Montecristi puede tardar semanas por pieza",
+  "partidas": [
+    {
+      "codigo": "6504.00",
+      "descripcion": "Sombreros y demás tocados, trenzados o fabricados por unión de tiras de cualquier materia"
+    },
+    {
+      "codigo": "6502.00",
+      "descripcion": "Cascos para sombreros, trenzados o fabricados por unión de tiras, sin ahormar ni guarnecer"
+    }
+  ],
+  "datos": [
+    {
+      "valor": "2012",
+      "etiqueta": "año en que la UNESCO declaró Patrimonio Cultural Inmaterial el tejido de paja toquilla",
+      "fuente": "https://sombreros.ec/"
+    }
+  ],
+  "requisitosUE": [
+    "Factura comercial y lista de empaque",
+    "Certificado de origen para el arancel preferente del acuerdo comercial UE–Ecuador (opcional)",
+    "Documento CITES solo si la fibra procediera de flora silvestre",
+    "El etiquetado textil de la UE solo se aplica a artículos fabricados con productos textiles"
+  ],
+  "productores": [
+    {
+      "nombre": "Homero Ortega",
+      "razonSocial": null,
+      "tipo": "productor-exportador",
+      "ciudad": "Cuenca",
+      "provincia": "Azuay",
+      "descripcion": "Empresa familiar con más de cien años y cinco generaciones. Produce, diseña y exporta sombreros de paja toquilla hechos a mano. Tiene museo y showroom en Cuenca.",
+      "productos": [
+        "Sombreros de paja toquilla",
+        "Carteras"
+      ],
+      "certificaciones": [],
+      "email": "info@homeroortega.com",
+      "telefono": "+593 7 280 9000",
+      "web": "https://homeroortega.com",
+      "fuente": "https://homeroortega.com/contactenos/"
+    },
+    {
+      "nombre": "K. Dorfzaun",
+      "razonSocial": null,
+      "tipo": "productor-exportador",
+      "ciudad": "Cuenca",
+      "provincia": "Azuay",
+      "descripcion": "Fábrica de Cuenca activa desde 1939. Produce sombreros de paja toquilla para mayoristas, sombrererías, diseñadores y marcas, y trabaja con tejedoras del Azuay.",
+      "productos": [
+        "Sombreros de paja toquilla"
+      ],
+      "certificaciones": [],
+      "email": "ventas@kdorfzaun.com",
+      "telefono": "+593 7 280 7563",
+      "web": "https://sombreros.ec",
+      "fuente": "https://sombreros.ec/"
+    },
+    {
+      "nombre": "Bravo Hats",
+      "razonSocial": null,
+      "tipo": "productor-exportador",
+      "ciudad": "Cuenca",
+      "provincia": "Azuay",
+      "descripcion": "Taller de Cuenca con actividad desde 1992. Vende al por mayor y con marca privada sombreros de paja toquilla y de paño fino. Producción desde 15 piezas, según el proyecto.",
+      "productos": [
+        "Sombreros de paja toquilla",
+        "Sombreros de paño fino"
+      ],
+      "certificaciones": [],
+      "email": "info@bravohats.com",
+      "telefono": "+593 99 926 8895",
+      "web": "https://www.bravohats.com",
+      "fuente": "https://www.bravohats.com/es/contact"
+    },
+    {
+      "nombre": "Unión Cañari (Terratoquilla)",
+      "razonSocial": null,
+      "tipo": "cooperativa",
+      "ciudad": "Azogues",
+      "provincia": "Cañar",
+      "descripcion": "Tejedoras del Cañar que trabajan la paja toquilla desde 1991. Producen en Borrero (Azogues), tienen tienda en Cuenca y aceptan ventas al por mayor.",
+      "productos": [
+        "Sombreros de paja toquilla"
+      ],
+      "certificaciones": [],
+      "email": "unioncanaritejedoras2024@hotmail.com",
+      "telefono": "+593 99 926 3984",
+      "web": "https://www.terratoquilla.com",
+      "fuente": "https://www.terratoquilla.com/"
+    },
+    {
+      "nombre": "Montecuador",
+      "razonSocial": null,
+      "tipo": "productor-exportador",
+      "ciudad": "Montecristi",
+      "provincia": "Manabí",
+      "descripcion": "Taller y tienda de sombreros Montecristi en la calle 9 de Julio. Vende modelos de distintos grados de tejido y cascos sin acabar. Tiene dirección de envíos en Miami.",
+      "productos": [
+        "Sombreros Montecristi",
+        "Cascos sin acabar"
+      ],
+      "certificaciones": [],
+      "email": "info@montecuadorhats.com",
+      "telefono": "+593 99 005 5128",
+      "web": "https://montecuadorhats.com",
+      "fuente": "https://montecuadorhats.com/"
+    },
+    {
+      "nombre": "Toquifina",
+      "razonSocial": null,
+      "tipo": "productor-exportador",
+      "ciudad": "Montecristi",
+      "provincia": "Manabí",
+      "descripcion": "Tienda de sombreros genuinos de Montecristi, en la esquina de 9 de Julio y Rocafuerte. Vende modelos desde sombreros de uso diario hasta superfinos, y accesorios.",
+      "productos": [
+        "Sombreros Montecristi",
+        "Accesorios para sombrero"
+      ],
+      "certificaciones": [],
+      "email": "toquifina@yahoo.com",
+      "telefono": "+593 97 898 4435",
+      "web": "https://toquifina.com",
+      "fuente": "https://toquifina.com/"
+    },
+    {
+      "nombre": "Panama Hats Montecristi",
+      "razonSocial": null,
+      "tipo": "productor-exportador",
+      "ciudad": "Montecristi",
+      "provincia": "Manabí",
+      "descripcion": "Artesanos de Montecristi que venden sombreros de grado fino y superfino. Envían a todo el mundo con DHL o FedEx.",
+      "productos": [
+        "Sombreros Montecristi fino y superfino"
+      ],
+      "certificaciones": [],
+      "email": "panamahatsmontecristi@gmail.com",
+      "telefono": "+593 98 807 2385",
+      "web": "https://panamahatsmontecristi.com",
+      "fuente": "https://panamahatsmontecristi.com/"
+    }
+  ]
+}

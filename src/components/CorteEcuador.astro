@@ -1,0 +1,59 @@
+---
+import { obtenerProductos } from '@/data/catalogo';
+import { altitudEn, LIENZO, MARCAS, nieves, trazoTierra, yDe } from '@/data/perfil';
+
+const productos = await obtenerProductos();
+const marcas = productos.map(({ id, data }) => {
+  const { x, rotulo } = MARCAS[id]!;
+  return { id, nombre: data.nombreCorto, x, rotulo, suelo: yDe(altitudEn(x)) };
+});
+const pct = (valor: number, total: number): string => `${((valor / total) * 100).toFixed(2)}%`;
+---
+
+<div class="corte relative overflow-hidden">
+  <div class="corte__lienzo relative">
+    <svg viewBox={`0 0 ${LIENZO.ancho} ${LIENZO.alto}`} class="block w-full" aria-hidden="true">
+      <path d={`M0 ${yDe(0)}H200V${LIENZO.alto}H0Z`} fill="var(--color-oceano)"></path>
+      <path d={trazoTierra} fill="var(--color-tinta)"></path>
+      {nieves.map((d) => <path d={d} fill="#fff" />)}
+      <g class="hidden lg:block" stroke="var(--color-tinta)" stroke-width="1.5">
+        {marcas.map(({ x, rotulo, suelo }) => <path d={`M${x} ${rotulo + 8}V${suelo}`} />)}
+      </g>
+      <g class="hidden lg:block" fill="var(--color-bandera)" stroke="#fff" stroke-width="2">
+        {marcas.map(({ x, suelo }) => <circle cx={x} cy={suelo} r="6" />)}
+      </g>
+    </svg>
+    <nav aria-label="Productos según la altitud a la que se producen" class="hidden lg:block">
+      <ul>
+        {
+          marcas.map(({ id, nombre, x, rotulo }) => (
+            <li class="absolute -translate-x-1/2 -translate-y-full" style={`left:${pct(x, LIENZO.ancho)};top:${pct(rotulo + 8, LIENZO.alto)}`}>
+              <a href={`/productos/${id}`} class="block px-1 py-1 text-[0.98rem] leading-none font-bold whitespace-nowrap decoration-2 underline-offset-4 hover:underline">{nombre}</a>
+            </li>
+          ))
+        }
+      </ul>
+    </nav>
+    <p class="absolute hidden text-[0.85rem] leading-tight font-medium lg:block" style={`left:${pct(770, LIENZO.ancho)};top:${pct(yDe(6263), LIENZO.alto)};transform:translate(-50%,-125%)`}>Chimborazo, 6.263 m</p>
+    <p class="absolute hidden text-[0.85rem] leading-tight font-medium lg:block" style={`left:${pct(1075, LIENZO.ancho)};top:${pct(yDe(5897), LIENZO.alto)};transform:translate(-50%,-125%)`}>Cotopaxi, 5.897 m</p>
+    <ul class="corte__zonas pointer-events-none absolute inset-x-0 bottom-0 text-[0.92rem] font-semibold text-white" aria-hidden="true">
+      <li style="left:2.4%" class="hidden lg:block">Pacífico</li>
+      <li style="left:27%">Costa</li>
+      <li style="left:62%">Sierra</li>
+      <li style="left:91%">Amazonía</li>
+    </ul>
+  </div>
+</div>
+
+<style>
+  /* En móvil el corte se amplía y se centra en los Andes: ocupa el ancho sin rótulos ilegibles. */
+  .corte__lienzo { width: 200vw; margin-left: -72vw; }
+  .corte__zonas li { position: absolute; bottom: 0.7rem; transform: translateX(-50%); white-space: nowrap; }
+  .corte__zonas li:first-child { transform: none; }
+  @media (min-width: 40rem) {
+    .corte__lienzo { width: 130vw; margin-left: -24vw; }
+  }
+  @media (min-width: 64rem) {
+    .corte__lienzo { width: 100%; margin-left: 0; }
+  }
+</style>

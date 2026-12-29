@@ -1,0 +1,25 @@
+---
+import Cabecera from '@/components/Cabecera.astro';
+import { site } from '@/data/site';
+import Base from '@/layouts/Base.astro';
+---
+
+<Base title="Aviso legal y privacidad" description="Origen de los datos del directorio, alcance de la información y privacidad.">
+  <Cabecera titulo="Aviso legal y privacidad" />
+  <section class="seccion">
+    <div class="wrap space-y-10 [&_p]:mt-3 [&_p]:max-w-[65ch]">
+      <div>
+        <h2 class="bloque-titulo">De dónde salen los contactos</h2>
+        <p>Los correos, teléfonos y webs son datos profesionales que cada empresa o asociación publica en su propia página o en un directorio del sector. Se comprobaron el {site.comprobado}. Se publican buzones de empresa, no direcciones personales.</p>
+      </div>
+      <div>
+        <h2 class="bloque-titulo">Qué no garantiza el directorio</h2>
+        <p>Aparecer aquí no supone recomendación, aval ni verificación de solvencia. Las certificaciones son las que declara cada empresa: pide el documento vigente antes de comprar. La guía de importación es orientativa y no sustituye al asesoramiento aduanero.</p>
+      </div>
+      <div>
+        <h2 class="bloque-titulo">Privacidad</h2>
+        <p>Esta web no usa cookies, no mide las visitas y no tiene formularios que envíen datos. El buscador funciona en tu navegador. Cuando pulsas un correo o un teléfono, el mensaje sale de tu dispositivo directamente hacia la empresa.</p>
+      </div>
+    </div>
+  </section>
+</Base>

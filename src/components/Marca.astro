@@ -1,0 +1,16 @@
+---
+interface Props {
+  class?: string;
+}
+const { class: clase } = Astro.props;
+---
+
+<span class:list={['flex items-center gap-3', clase]}>
+  <svg viewBox="0 0 44 32" class="h-8 w-11 shrink-0" aria-hidden="true">
+    <path d="M1 24 14 3l7 11 6-8 16 18Z" fill="currentColor"></path>
+    <path d="M1 29h42" stroke="var(--color-bandera)" stroke-width="3"></path>
+  </svg>
+  <span class="text-[1.02rem] leading-[1.12] font-bold [font-stretch:104%]">
+    Cámara de Comercio<br /><span class="font-medium">Consulado del Ecuador</span>
+  </span>
+</span>

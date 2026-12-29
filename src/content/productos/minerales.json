@@ -1,0 +1,128 @@
+{
+  "nombre": "Concentrados de minerales",
+  "nombreCorto": "Minerales",
+  "resumen": "Concentrado de cobre, concentrado de oro y doré de las dos grandes minas de la Amazonía sur, vendidos a fundiciones y refinerías.",
+  "descripcion": [
+    "Ecuador exporta minerales de dos minas de gran escala en Zamora Chinchipe: Mirador, de EcuaCorriente, que produce concentrado de cobre, y Fruta del Norte, de Lundin Gold, que produce concentrado de oro y doré. Los compradores son fundiciones y refinerías, no el comercio minorista ni pequeños importadores.",
+    "En 2025 las exportaciones mineras sumaron 4.158 millones de dólares, un 26 % más que el año anterior. El concentrado de plomo y cobre aportó 1.727 millones y el doré, una aleación de oro y plata que se refina fuera del país, 1.138 millones. China y la Unión Europea fueron los principales destinos. Quedan fuera de esta ficha la minería informal y los comercializadores."
+  ],
+  "zona": "amazonia",
+  "altitud": null,
+  "provincias": [
+    "Zamora Chinchipe"
+  ],
+  "variedades": [
+    "Concentrado de cobre",
+    "Concentrado de oro",
+    "Doré (aleación de oro y plata)"
+  ],
+  "formatos": [
+    "Concentrado a granel, según contrato",
+    "Barras de doré"
+  ],
+  "temporada": "Producción continua todo el año",
+  "partidas": [
+    {
+      "codigo": "2603.00",
+      "descripcion": "Minerales de cobre y sus concentrados"
+    },
+    {
+      "codigo": "2616.90",
+      "descripcion": "Minerales de los demás metales preciosos y sus concentrados"
+    },
+    {
+      "codigo": "7108.12",
+      "descripcion": "Oro en bruto para uso no monetario (doré)"
+    }
+  ],
+  "datos": [
+    {
+      "valor": "4.158 M$",
+      "etiqueta": "de exportaciones mineras en 2025",
+      "fuente": "https://www.forbes.com.ec/negocios/mineria-ecuador-exporto-us-4158-millones-2025-n88394"
+    },
+    {
+      "valor": "1.727 M$",
+      "etiqueta": "de concentrado de plomo y cobre exportado en 2025",
+      "fuente": "https://www.forbes.com.ec/negocios/mineria-ecuador-exporto-us-4158-millones-2025-n88394"
+    },
+    {
+      "valor": "1.138,5 M$",
+      "etiqueta": "de oro en doré exportado en 2025 (10,5 toneladas)",
+      "fuente": "https://www.forbes.com.ec/negocios/mineria-ecuador-exporto-us-4158-millones-2025-n88394"
+    }
+  ],
+  "requisitosUE": [
+    "Reglamento (UE) 2017/821 sobre minerales de conflicto: diligencia debida del importador de oro y de minerales que lo contengan",
+    "Documentación aduanera de exportación ante el SENAE",
+    "Clasificación y registro del concentrado según REACH y CLP, a cargo del importador"
+  ],
+  "productores": [
+    {
+      "nombre": "Cámara de Minería del Ecuador (CME)",
+      "razonSocial": null,
+      "tipo": "gremio",
+      "ciudad": "Quito",
+      "provincia": "Pichincha",
+      "descripcion": "Gremio de la minería a gran escala en Ecuador. Representa a sus socios ante las autoridades y publica el directorio de su junta directiva y su lista de socios.",
+      "productos": [
+        "Directorio de socios",
+        "Información sectorial"
+      ],
+      "certificaciones": [],
+      "email": null,
+      "telefono": "+593 2 298 6625",
+      "web": "https://cme.org.ec",
+      "fuente": "https://cme.org.ec/"
+    },
+    {
+      "nombre": "EcuaCorriente (Mina Mirador)",
+      "razonSocial": "EcuaCorriente S.A.",
+      "tipo": "productor-exportador",
+      "ciudad": "Quito",
+      "provincia": "Pichincha",
+      "descripcion": "Operadora de la mina Mirador, en Tundayme (Zamora Chinchipe). Tiene oficina en Quito. Produce concentrado de cobre, exportado sobre todo a China.",
+      "productos": [
+        "Concentrado de cobre"
+      ],
+      "certificaciones": [],
+      "email": null,
+      "telefono": "+593 2 397 2000",
+      "web": "https://www.ecsa.com.ec",
+      "fuente": "https://www.ecsa.com.ec/"
+    },
+    {
+      "nombre": "Lundin Gold (Fruta del Norte)",
+      "razonSocial": "Aurelian Ecuador S.A.",
+      "tipo": "productor-exportador",
+      "ciudad": "Quito",
+      "provincia": "Pichincha",
+      "descripcion": "Opera en Zamora Chinchipe la mina subterránea Fruta del Norte. Produce concentrado de oro y doré. Su matriz, Lundin Gold Inc., tiene sede en Vancouver y atiende en ese correo.",
+      "productos": [
+        "Concentrado de oro",
+        "Doré"
+      ],
+      "certificaciones": [],
+      "email": "info@lundingold.com",
+      "telefono": "+593 2 299 6400",
+      "web": "https://lundingold.com",
+      "fuente": "https://lundingold.com/contact"
+    },
+    {
+      "nombre": "CAPEMM",
+      "razonSocial": null,
+      "tipo": "gremio",
+      "ciudad": "Portovelo",
+      "provincia": "El Oro",
+      "descripcion": "Cámara de productores y exportadores minero-metalúrgicos de Portovelo. Es una asociación, no un vendedor.",
+      "productos": [
+        "Contacto con empresas asociadas"
+      ],
+      "certificaciones": [],
+      "email": "info@capemm.org",
+      "telefono": "+593 99 104 5711",
+      "web": "https://www.capemm.org",
+      "fuente": "https://www.capemm.org/"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+---
+// Miniatura del corte del país con la franja de altitud del producto.
+import { LIENZO, trazoTierra, yDe } from '@/data/perfil';
+
+interface Props {
+  min: number;
+  max: number;
+}
+const { min, max } = Astro.props;
+const metros = (m: number): string => m.toLocaleString('es-ES', { useGrouping: 'always' } as Intl.NumberFormatOptions);
+const texto = max <= 0 ? 'Mar y litoral' : `De ${metros(min)} a ${metros(max)} m de altitud`;
+const arriba = yDe(Math.max(max, 180));
+const alto = Math.max(yDe(min) - arriba, 14);
+---
+
+<figure>
+  <svg viewBox={`0 40 ${LIENZO.ancho} ${LIENZO.alto - 40}`} class="block w-full rounded-pieza bg-niebla" aria-hidden="true">
+    <defs><clipPath id="tierra"><path d={trazoTierra}></path><rect x="0" y={yDe(0)} width="200" height="60"></rect></clipPath></defs>
+    <path d={`M0 ${yDe(0)}H200V${LIENZO.alto}H0Z`} fill="var(--color-oceano)"></path>
+    <path d={trazoTierra} fill="var(--color-tinta)"></path>
+    <rect x="0" y={max <= 0 ? yDe(0) : arriba} width={max <= 0 ? 200 : LIENZO.ancho} height={max <= 0 ? 60 : alto} fill="var(--color-sol)" clip-path="url(#tierra)"></rect>
+  </svg>
+  <figcaption class="mt-2 font-semibold">{texto}</figcaption>
+</figure>

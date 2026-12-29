@@ -1,0 +1,59 @@
+---
+import '@/styles/global.css';
+import fuente from '@fontsource-variable/archivo/files/archivo-latin-wdth-normal.woff2?url';
+import type { ImageMetadata } from 'astro';
+import { getImage } from 'astro:assets';
+import Footer from '@/components/Footer.astro';
+import Header from '@/components/Header.astro';
+import { foto } from '@/data/fotos';
+import { site } from '@/data/site';
+
+interface Props {
+  title: string;
+  description: string;
+  ogImage?: ImageMetadata;
+  jsonLd?: Record<string, unknown>[];
+  noindex?: boolean;
+}
+const { title, description, ogImage = foto('banano').src, jsonLd = [], noindex = false } = Astro.props;
+
+const ruta = Astro.url.pathname.replace(/(index)?\.html$/, '').replace(/(.)\/$/, '$1');
+const canonical = new URL(ruta, Astro.site).href;
+const og = await getImage({ src: ogImage, width: 1200, height: 630, format: 'jpg', fit: 'cover' });
+const ogUrl = new URL(og.src, Astro.site).href;
+const tituloCompleto = title === site.nombre ? title : `${title} | Cámara de Comercio, Consulado del Ecuador`;
+const serializar = (ld: Record<string, unknown>): string =>
+  JSON.stringify({ '@context': 'https://schema.org', ...ld }).replace(/</g, '\\u003c');
+---
+
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>{tituloCompleto}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonical} />
+    {/* Mientras sea demo no se indexa. Al publicar: quitar PUBLIC_DEMO y la cabecera X-Robots-Tag de vercel.json. */}
+    {(noindex || import.meta.env.PUBLIC_DEMO === 'true') && <meta name="robots" content="noindex, nofollow" />}
+    <meta name="theme-color" content="#ffd400" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="sitemap" href="/sitemap-index.xml" />
+    <link rel="preload" href={fuente} as="font" type="font/woff2" crossorigin />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content={site.nombre} />
+    <meta property="og:locale" content="es_ES" />
+    <meta property="og:title" content={tituloCompleto} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:image" content={ogUrl} />
+    <meta name="twitter:card" content="summary_large_image" />
+    {jsonLd.map((ld) => <script is:inline type="application/ld+json" set:html={serializar(ld)} />)}
+  </head>
+  <body>
+    <a href="#contenido" class="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-50 focus:bg-tinta focus:px-4 focus:py-3 focus:text-white">Saltar al contenido</a>
+    <Header />
+    <main id="contenido" tabindex="-1" class="outline-none"><slot /></main>
+    <Footer />
+  </body>
+</html>

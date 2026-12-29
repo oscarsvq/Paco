@@ -1,0 +1,166 @@
+{
+  "nombre": "Palmito en conserva",
+  "nombreCorto": "Palmito",
+  "resumen": "Corazones de palmito en lata, frasco y pouch del noroccidente ecuatoriano; Ecuador es el mayor exportador mundial.",
+  "descripcion": [
+    "El palmito ecuatoriano procede de plantaciones de pejibaye, sobre todo en Pedro Vicente Maldonado (Pichincha), Esmeraldas y Santo Domingo de los Tsáchilas. Ecuador abastece cerca del 75 % de la demanda mundial y exporta casi toda su producción, principalmente en conserva a Francia, Estados Unidos y Chile.",
+    "Las plantas procesadoras ofrecen palmito entero, en trozos, rodajas, cubos y mitades, en lata, frasco de vidrio y pouch. Varias elaboran también derivados como espaguetis y arroz de palmito, y trabajan con marca blanca. El Atlas agroeconómico 2026 señala a España y Reino Unido entre los mercados con potencial."
+  ],
+  "zona": "costa",
+  "altitud": {
+    "min": 0,
+    "max": 650
+  },
+  "provincias": [
+    "Pichincha",
+    "Esmeraldas",
+    "Santo Domingo de los Tsáchilas"
+  ],
+  "variedades": [
+    "Palmito entero",
+    "Trozos",
+    "Rodajas",
+    "Cubos",
+    "Mitades",
+    "Palmito entero meristemo",
+    "Espaguetis y arroz de palmito"
+  ],
+  "formatos": [
+    "Lata de 400 g",
+    "Lata de 800 g",
+    "Lata A10 de 2.920 g",
+    "Frasco de vidrio",
+    "Pouch",
+    "Contenedor de 20 o 40 pies"
+  ],
+  "temporada": "Todo el año",
+  "partidas": [
+    {
+      "codigo": "2008.91",
+      "descripcion": "Palmitos preparados o conservados de otro modo"
+    }
+  ],
+  "datos": [
+    {
+      "valor": "67,7 M$",
+      "etiqueta": "exportados en 2025 como palmito en conserva",
+      "fuente": "https://www.eluniverso.com/economia/industrias/ecuador-nuevos-productos-con-potencial-exportaciones-atlas-2026-nota/"
+    }
+  ],
+  "requisitosUE": [
+    "Sistema HACCP y buenas prácticas de fabricación conforme al Reglamento (CE) 852/2004",
+    "Límites de contaminantes del Reglamento (UE) 2023/915",
+    "Etiquetado conforme al Reglamento (UE) 1169/2011",
+    "Materiales en contacto con alimentos conforme al Reglamento (CE) 1935/2004",
+    "Prueba de origen para aplicar la preferencia arancelaria del Acuerdo Comercial UE-Ecuador",
+    "Para producto orgánico: certificado de inspección en TRACES"
+  ],
+  "productores": [
+    {
+      "nombre": "Tropical Foods",
+      "razonSocial": "Tropicalfoods S.A.",
+      "tipo": "productor-exportador",
+      "ciudad": "Pedro Vicente Maldonado",
+      "provincia": "Pichincha",
+      "descripcion": "Produce y exporta corazones de palmito, pastas de palmito y yuca en conserva desde el noroccidente de Pichincha. Cuenta con plantaciones propias y de fincas asociadas, y fue fundada en 2007.",
+      "productos": [
+        "Corazones de palmito",
+        "Pastas de palmito",
+        "Yuca en conserva"
+      ],
+      "certificaciones": [
+        "IFS",
+        "FDA",
+        "BASC",
+        "Kosher"
+      ],
+      "email": "info@tropicalfoods.com.ec",
+      "telefono": "+593 2 239 2735",
+      "web": "http://www.tropicalfoods.com.ec/",
+      "fuente": "http://www.tropicalfoods.com.ec/Contacto.html"
+    },
+    {
+      "nombre": "Proceconsa",
+      "razonSocial": "Procesadora Continental de Alimentos S.A.",
+      "tipo": "productor-exportador",
+      "ciudad": "Puembo",
+      "provincia": "Pichincha",
+      "descripcion": "Agroexportadora de palmito con cuatro haciendas propias en el Chocó, más de 400 contenedores al año y marca blanca para cadenas de supermercados. Ofrece palmito en lata, vidrio, pouch e IQF.",
+      "productos": [
+        "Palmito en lata",
+        "Palmito en vidrio",
+        "Palmito en pouch",
+        "Palmito congelado IQF"
+      ],
+      "certificaciones": [
+        "IFS",
+        "Kosher",
+        "BASC"
+      ],
+      "email": "ventas@proceconsa.com",
+      "telefono": "+593 2 389 5655",
+      "web": "https://agro-proceconsa.com/",
+      "fuente": "https://agro-proceconsa.com/pages/ubicacion"
+    },
+    {
+      "nombre": "Alimentos SNOB",
+      "razonSocial": "SIPIA S.A.",
+      "tipo": "productor-exportador",
+      "ciudad": "Puembo",
+      "provincia": "Pichincha",
+      "descripcion": "Conservera ecuatoriana con más de 40 años de trayectoria y equipo de comercio exterior. Su catálogo incluye palmito entero en lata y frasco de vidrio, además de piña, jaleas y chocho en salmuera.",
+      "productos": [
+        "Palmito entero en lata",
+        "Palmito entero en frasco"
+      ],
+      "certificaciones": [
+        "FDA",
+        "Kosher",
+        "Direct Trade"
+      ],
+      "email": "info@alimentossnob.com",
+      "telefono": "+593 2 389 5615",
+      "web": "https://alimentossnob.com/en/",
+      "fuente": "https://alimentossnob.com/en/categoria-producto/canned-vegetables-and-greens/palmetto/"
+    },
+    {
+      "nombre": "Ecuaconservas",
+      "razonSocial": "Alimentos y Conservas del Ecuador S.A.",
+      "tipo": "exportador",
+      "ciudad": "Pedro Vicente Maldonado",
+      "provincia": "Pichincha",
+      "descripcion": "Procesadora con sede en Pedro Vicente Maldonado centrada en la exportación de palmito. Ofrece lata de 1/2 kg, 1 kg y A10, y frasco de 450 ml; también conserva papaya, tomate de árbol y mango.",
+      "productos": [
+        "Palmito en conserva",
+        "Papaya andina",
+        "Tomate de árbol",
+        "Mango"
+      ],
+      "certificaciones": [],
+      "email": null,
+      "telefono": null,
+      "web": "https://ecuaconservas.com/",
+      "fuente": "https://ecuaconservas.com/contact/"
+    },
+    {
+      "nombre": "Inaexpo (Pronaca)",
+      "razonSocial": "I.A.E. Industria Agrícola Exportadora Inaexpo C.A.",
+      "tipo": "exportador",
+      "ciudad": "Santo Domingo",
+      "provincia": "Santo Domingo de los Tsáchilas",
+      "descripcion": "División de palmito del grupo Pronaca, con planta en Santo Domingo. Su catálogo incluye palmito entero, trozos, rodajas, cubos y mitades, además de espaguetis, arroz y lasaña de palmito.",
+      "productos": [
+        "Palmito entero",
+        "Palmito en trozos",
+        "Palmito en rodajas",
+        "Espaguetis de palmito",
+        "Arroz de palmito"
+      ],
+      "certificaciones": [],
+      "email": null,
+      "telefono": "+593 2 397 6400",
+      "web": "https://pronaca.com/inaexpo/",
+      "fuente": "https://pronaca.com/contactanos-ecuador/"
+    }
+  ]
+}

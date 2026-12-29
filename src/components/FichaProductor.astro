@@ -1,0 +1,49 @@
+---
+import Icono from '@/components/Icono.astro';
+import { TIPOS, type Productor } from '@/data/catalogo';
+
+interface Props {
+  productor: Productor;
+  /** Producto por el que se pregunta en el asunto del correo. */
+  asunto?: string;
+  nivel?: 'h2' | 'h3';
+}
+const { productor: p, asunto, nivel: Titulo = 'h3' } = Astro.props;
+const lugar = [p.ciudad, p.provincia].filter((v, i, a) => v && a.indexOf(v) === i).join(', ');
+const mailto = p.email && `mailto:${p.email}?subject=${encodeURIComponent(`Consulta de importación${asunto ? `: ${asunto.toLowerCase()}` : ' desde España'}`)}`;
+const dominio = p.web && new URL(p.web).hostname.replace(/^www\./, '');
+---
+
+<article class="grid gap-x-12 gap-y-5 py-8 lg:grid-cols-[minmax(0,1fr)_21rem]">
+  <div>
+    <Titulo class="bloque-titulo">{p.nombre}</Titulo>
+    <p class="mt-1 text-gris">{TIPOS[p.tipo]}{lugar && ` en ${lugar}`}</p>
+    <p class="mt-3 max-w-[65ch]">{p.descripcion}</p>
+    <slot />
+    {
+      (p.productos.length > 0 || p.certificaciones.length > 0) && (
+        <dl class="mt-3 grid gap-1.5 text-[0.98rem]">
+          {p.productos.length > 0 && <div><dt class="inline font-semibold">Ofrece: </dt><dd class="inline">{p.productos.join(', ')}</dd></div>}
+          {p.certificaciones.length > 0 && <div><dt class="inline font-semibold">Certificaciones que declara: </dt><dd class="inline">{p.certificaciones.join(', ')}</dd></div>}
+        </dl>
+      )
+    }
+  </div>
+  <div class="flex flex-col gap-1">
+    {
+      p.email && mailto && (
+        <>
+          <a href={mailto} class="boton-oceano w-full"><Icono nombre="correo" />Escribir un correo</a>
+          <div class="flex items-center justify-between gap-2">
+            <span class="min-w-0 break-all">{p.email}</span>
+            <button type="button" class="inline-flex size-11 shrink-0 items-center justify-center rounded-pieza text-oceano hover:bg-niebla" data-copiar={p.email} hidden>
+              <Icono nombre="copiar" /><span class="sr-only">Copiar el correo de {p.nombre}</span>
+            </button>
+          </div>
+        </>
+      )
+    }
+    {p.telefono && <a href={`tel:${p.telefono.replace(/(?!^\+)[^\d]/g, '')}`} class="enlace inline-flex min-h-11 items-center gap-2.5"><Icono nombre="telefono" />{p.telefono}</a>}
+    {p.web && <a href={p.web} rel="noopener external" class="enlace inline-flex min-h-11 items-center gap-2.5"><Icono nombre="web" /><span class="min-w-0 break-all">{dominio}</span></a>}
+  </div>
+</article>

@@ -1,0 +1,17 @@
+---
+import Icono from '@/components/Icono.astro';
+import { obtenerProductos } from '@/data/catalogo';
+
+const productos = await obtenerProductos();
+---
+
+<form action="/productores" method="get" role="search" class="max-w-lg">
+  <label for="buscador" class="mb-2 block font-semibold">Producto, empresa o provincia</label>
+  <div class="flex gap-2">
+    <input id="buscador" name="q" type="search" list="sugerencias" required autocomplete="off" enterkeyhint="search" placeholder="Por ejemplo, cacao" class="campo border-tinta" />
+    <button class="boton-tinta shrink-0" type="submit"><Icono nombre="buscar" /><span class="max-[22rem]:sr-only">Buscar</span></button>
+  </div>
+  <datalist id="sugerencias">
+    {productos.map(({ data }) => <option value={data.nombreCorto} />)}
+  </datalist>
+</form>

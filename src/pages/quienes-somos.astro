@@ -1,0 +1,41 @@
+---
+import Cabecera from '@/components/Cabecera.astro';
+import { site } from '@/data/site';
+import Base from '@/layouts/Base.astro';
+
+const bloques = [
+  {
+    titulo: 'Misión',
+    texto: 'Acercar la oferta ecuatoriana a quien quiere importarla: productos fáciles de encontrar, contactos comerciales directos y la información necesaria para empezar una relación duradera.',
+  },
+  {
+    titulo: 'Visión',
+    texto: 'Ser un punto de referencia digital para quienes desean conocer la diversidad exportadora del país y abrir nuevas vías de cooperación internacional.',
+  },
+];
+const valores = [
+  { titulo: 'Transparencia', texto: 'Cada contacto enlaza a su web, y separamos empresas, cooperativas y asociaciones.' },
+  { titulo: 'Identidad y diversidad', texto: 'Reconocemos los territorios, las tradiciones productivas y la innovación del Ecuador.' },
+  { titulo: 'Responsabilidad', texto: 'Animamos a pedir trazabilidad y a verificar cada proveedor antes de cerrar un acuerdo.' },
+  { titulo: 'Colaboración', texto: 'Ponemos en contacto a compradores, productores y organizaciones para que ganen ambas partes.' },
+];
+---
+
+<Base title="Quiénes somos" description="Un puente comercial entre los productores del Ecuador y los importadores: misión, visión y valores.">
+  <Cabecera titulo="Un puente comercial hacia Ecuador" miga="Quiénes somos" intro="Unimos a quienes producen y exportan en Ecuador con quienes buscan descubrir, comprar y distribuir sus productos." />
+  <section class="seccion">
+    <div class="wrap grid gap-x-16 gap-y-10 md:grid-cols-2">
+      {bloques.map(({ titulo, texto }) => <div><h2 class="seccion-titulo">{titulo}</h2><p class="mt-4 max-w-[55ch] text-[1.15rem] leading-relaxed">{texto}</p></div>)}
+    </div>
+  </section>
+  <section class="sobre-oscuro seccion bg-oceano text-white">
+    <div class="wrap">
+      <h2 class="seccion-titulo">Cómo trabajamos</h2>
+      <dl class="mt-8 grid gap-x-16 gap-y-8 md:grid-cols-2">
+        {valores.map(({ titulo, texto }) => <div><dt class="bloque-titulo">{titulo}</dt><dd class="mt-2 max-w-[55ch]">{texto}</dd></div>)}
+      </dl>
+      <a href="/productos" class="boton-sol mt-10">Ver los productos</a>
+    </div>
+  </section>
+  {site.aviso && <section class="py-12"><div class="wrap"><h2 class="bloque-titulo">Sobre esta iniciativa</h2><p class="mt-3 max-w-[65ch]">{site.aviso}</p></div></section>}
+</Base>

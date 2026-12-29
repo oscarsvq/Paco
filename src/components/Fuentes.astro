@@ -1,0 +1,13 @@
+---
+interface Props {
+  fuentes: { titulo: string; url: string }[];
+}
+const { fuentes } = Astro.props;
+---
+
+<details class="mt-3">
+  <summary class="inline-flex min-h-11 cursor-pointer items-center font-semibold text-oceano underline underline-offset-4">{fuentes.length === 1 ? 'Fuente' : `${fuentes.length} fuentes`}</summary>
+  <ul class="lista mt-1 text-[0.98rem]">
+    {fuentes.map(({ titulo, url }) => <li><a href={url} rel="noopener external" class="enlace font-medium">{titulo}</a></li>)}
+  </ul>
+</details>

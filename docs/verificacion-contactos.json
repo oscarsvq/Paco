@@ -1,0 +1,118 @@
+{
+  "fecha": "2026-12-29",
+  "total": 90,
+  "revisar": [
+    {
+      "producto": "atun",
+      "nombre": "Promopesca",
+      "fuente": "http://www.promopesca.com.ec/certificaciones/",
+      "email": null,
+      "telefono": null,
+      "error": "UND_ERR_SOCKET"
+    },
+    {
+      "producto": "atun",
+      "nombre": "Eurofish",
+      "fuente": "https://www.eurofish.com.ec/contact/",
+      "email": null,
+      "telefono": null,
+      "error": "HTTP 403"
+    },
+    {
+      "producto": "brocoli",
+      "nombre": "Ecofroz",
+      "fuente": "https://www.ecofroz.com/contact-us",
+      "email": false,
+      "telefono": false,
+      "error": null
+    },
+    {
+      "producto": "cacao",
+      "nombre": "Fortaleza del Valle",
+      "fuente": "https://fortalezavalle.org/",
+      "email": false,
+      "telefono": false,
+      "error": null
+    },
+    {
+      "producto": "cacao",
+      "nombre": "Cofinacocoa",
+      "fuente": "http://cofinacocoa.com/",
+      "email": null,
+      "telefono": null,
+      "error": "CERT_HAS_EXPIRED"
+    },
+    {
+      "producto": "cafe",
+      "nombre": "APECAP",
+      "fuente": "https://apecapecuador.org/",
+      "email": false,
+      "telefono": false,
+      "error": null
+    },
+    {
+      "producto": "frutas",
+      "nombre": "Palora Exporter",
+      "fuente": "https://paloraexporter.com/es/contactanos/",
+      "email": null,
+      "telefono": null,
+      "error": "UND_ERR_SOCKET"
+    },
+    {
+      "producto": "minerales",
+      "nombre": "Cámara de Minería del Ecuador (CME)",
+      "fuente": "https://cme.org.ec/",
+      "email": null,
+      "telefono": null,
+      "error": "UND_ERR_SOCKET"
+    },
+    {
+      "producto": "minerales",
+      "nombre": "EcuaCorriente (Mina Mirador)",
+      "fuente": "https://www.ecsa.com.ec/",
+      "email": null,
+      "telefono": null,
+      "error": "UND_ERR_CONNECT_TIMEOUT"
+    },
+    {
+      "producto": "minerales",
+      "nombre": "Lundin Gold (Fruta del Norte)",
+      "fuente": "https://lundingold.com/contact",
+      "email": true,
+      "telefono": false,
+      "error": null
+    },
+    {
+      "producto": "paja-toquilla",
+      "nombre": "Homero Ortega",
+      "fuente": "https://homeroortega.com/contactenos/",
+      "email": null,
+      "telefono": null,
+      "error": "UND_ERR_SOCKET"
+    },
+    {
+      "producto": "quinua",
+      "nombre": "COPROBICH",
+      "fuente": "https://coprobich.org/contactanos",
+      "email": false,
+      "telefono": false,
+      "error": null
+    },
+    {
+      "producto": "quinua",
+      "nombre": "Amati Foods",
+      "fuente": "https://www.amatifoods.com/contactanos/",
+      "email": null,
+      "telefono": null,
+      "error": "UND_ERR_SOCKET"
+    },
+    {
+      "producto": "quinua",
+      "nombre": "Nindalgo",
+      "fuente": "https://www.nindalgo.com/",
+      "email": null,
+      "telefono": null,
+      "error": "UND_ERR_SOCKET"
+    }
+  ]
+}

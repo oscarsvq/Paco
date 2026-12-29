@@ -1,0 +1,169 @@
+{
+  "nombre": "Quinua y granos andinos",
+  "nombreCorto": "Quinua",
+  "resumen": "Quinua, chía, amaranto y chocho de Chimborazo, Imbabura y Cotopaxi: grano, harinas y snacks de organizaciones y empresas.",
+  "descripcion": [
+    "Los granos andinos ecuatorianos se cultivan en pequeñas fincas de la Sierra. Chimborazo concentra la quinua, con organizaciones indígenas como COPROBICH; Imbabura y Cotopaxi destacan en chocho y amaranto. La oferta incluye grano, harinas, hojuelas, pops y snacks, en línea convencional y orgánica, para ingredientes y para marca propia.",
+    "Las exportaciones de quinua son pequeñas en volumen: 715 t en 2025, con destinos en la Unión Europea, Israel, Estados Unidos y Canadá. La chía se produce en Imbabura y otras provincias. El chocho (altramuz andino) se vende desamargado, en snacks o en conserva; en la UE el altramuz es alérgeno de declaración obligatoria."
+  ],
+  "zona": "sierra",
+  "altitud": {
+    "min": 2400,
+    "max": 3200
+  },
+  "provincias": [
+    "Chimborazo",
+    "Imbabura",
+    "Cotopaxi",
+    "Pichincha"
+  ],
+  "variedades": [
+    "Quinua",
+    "Chía",
+    "Amaranto",
+    "Chocho (altramuz andino)",
+    "Trigo sarraceno"
+  ],
+  "formatos": [
+    "Saco de 25 kg",
+    "Retail de 250 g a 500 g",
+    "Contenedor de 20 pies"
+  ],
+  "temporada": "Cosecha anual (el chocho se cosecha una vez al año)",
+  "partidas": [
+    {
+      "codigo": "1008.50",
+      "descripcion": "Quinua"
+    },
+    {
+      "codigo": "1008.90",
+      "descripcion": "Los demás cereales, incluido el amaranto"
+    },
+    {
+      "codigo": "1207.99",
+      "descripcion": "Las demás semillas oleaginosas, incluida la chía"
+    },
+    {
+      "codigo": "0713.99",
+      "descripcion": "Las demás legumbres secas, incluido el chocho"
+    }
+  ],
+  "datos": [
+    {
+      "valor": "715 t",
+      "etiqueta": "de quinua exportadas en 2025, por 1,99 M$",
+      "fuente": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=218&period=2025&cmdCode=100850&flowCode=X"
+    },
+    {
+      "valor": "137 t",
+      "etiqueta": "de quinua enviadas a la UE en 2025 (Francia, Países Bajos, España y Alemania)",
+      "fuente": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=218&period=2025&cmdCode=100850&flowCode=X"
+    }
+  ],
+  "requisitosUE": [
+    "Cumplimiento de los límites máximos de residuos de plaguicidas del Reglamento (CE) 396/2005",
+    "Certificado fitosanitario de Agrocalidad cuando el grano se envía sin transformar",
+    "Para producto orgánico: certificadora reconocida para Ecuador y certificado de inspección en TRACES por cada carga (Reglamento (UE) 2021/2306)",
+    "El chocho es altramuz: alérgeno de declaración obligatoria en el etiquetado (Reglamento (UE) 1169/2011); el importador debe confirmar su situación como alimento",
+    "Prueba de origen para aplicar la preferencia arancelaria del Acuerdo Comercial UE-Ecuador"
+  ],
+  "productores": [
+    {
+      "nombre": "COPROBICH",
+      "razonSocial": "Corporación de Productores y Comercializadores Orgánicos Bio Taita Chimborazo",
+      "tipo": "cooperativa",
+      "ciudad": "Colta",
+      "provincia": "Chimborazo",
+      "descripcion": "Organización indígena de productores puruhá. Produce, transforma y comercializa quinua orgánica y cultivos andinos, con exportación a Europa y América. Elabora harina, chocolate con quinua y pops de quinua.",
+      "productos": [
+        "Quinua orgánica",
+        "Harina de quinua",
+        "Pops de quinua",
+        "Chocolate con quinua"
+      ],
+      "certificaciones": [
+        "USDA",
+        "Agriculture Biologique",
+        "SPP",
+        "BCS"
+      ],
+      "email": "contabilidad@coprobich.com.ec",
+      "telefono": "+593 99 766 0435",
+      "web": "https://coprobich.org/",
+      "fuente": "https://coprobich.org/contactanos"
+    },
+    {
+      "nombre": "Cereales Andinos",
+      "razonSocial": null,
+      "tipo": "exportador",
+      "ciudad": "Quito",
+      "provincia": "Pichincha",
+      "descripcion": "Empresa de Quito con líneas de quinua en grano, snacks, premezclas y sopas. Mantiene una vía de contacto específica para exportaciones y otra para ventas en Estados Unidos y Europa.",
+      "productos": [
+        "Quinua en grano",
+        "Quinoa Snack",
+        "Premezclas de quinua",
+        "Sopas de quinua"
+      ],
+      "certificaciones": [],
+      "email": "export@cerealesandinos.com",
+      "telefono": "+593 99 615 3874",
+      "web": "https://shop.cerealesandinos.com/",
+      "fuente": "https://shop.cerealesandinos.com/contactenos"
+    },
+    {
+      "nombre": "Amati Foods",
+      "razonSocial": null,
+      "tipo": "exportador",
+      "ciudad": "Tumbaco",
+      "provincia": "Pichincha",
+      "descripcion": "Marca de amaranto y quinua con sede en Tumbaco, Quito. Elabora bebidas, cereales, harina y pops de amaranto, con producción bajo normas de comercio justo y exportación a varios países.",
+      "productos": [
+        "Bebidas de amaranto",
+        "Amaranto en grano",
+        "Harina de amaranto",
+        "Pops de amaranto y quinua"
+      ],
+      "certificaciones": [],
+      "email": "marketing@amatifoods.com",
+      "telefono": "+593 2 237 1618",
+      "web": "https://www.amatifoods.com/",
+      "fuente": "https://www.amatifoods.com/contactanos/"
+    },
+    {
+      "nombre": "CBAgroalimentaria",
+      "razonSocial": "Carrera Burbano Agroalimentaria",
+      "tipo": "productor",
+      "ciudad": "La Esperanza",
+      "provincia": "Pichincha",
+      "descripcion": "Pequeña agroindustria ecuatoriana de granos andinos que trabaja con mujeres agricultoras de su comunidad. Vende amaranto, trigo sarraceno y chocho al por mayor y en harinas.",
+      "productos": [
+        "Amaranto",
+        "Trigo sarraceno",
+        "Chocho"
+      ],
+      "certificaciones": [],
+      "email": "carreraburbanoagroalimentaria@gmail.com",
+      "telefono": "+593 99 921 8892",
+      "web": "https://cbagroalimentaria.com/",
+      "fuente": "https://cbagroalimentaria.com/"
+    },
+    {
+      "nombre": "Nindalgo",
+      "razonSocial": "Nindalgo S.A.",
+      "tipo": "exportador",
+      "ciudad": "Sigchos",
+      "provincia": "Cotopaxi",
+      "descripcion": "Procesa chocho en Sigchos y lo exporta como snacks deshidratados en marca blanca a Estados Unidos desde 2020. Compra a una red de unos 2.000 agricultores y exporta entre 60 y 120 t al año.",
+      "productos": [
+        "Chocho desamargado",
+        "Snacks de chocho"
+      ],
+      "certificaciones": [],
+      "email": "gerencia@nindalgo.com",
+      "telefono": "+593 99 366 5065",
+      "web": "https://www.nindalgo.com/",
+      "fuente": "https://www.nindalgo.com/"
+    }
+  ]
+}

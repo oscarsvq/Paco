@@ -1,0 +1,276 @@
+{
+  "nombre": "Cacao y chocolate",
+  "nombreCorto": "Cacao",
+  "resumen": "Cacao Nacional fino de aroma (Arriba), CCN-51 y semielaborados: pasta, manteca, polvo y chocolate.",
+  "descripcion": [
+    "Ecuador exportó en 2025 cacao y elaborados por 4.668 millones de dólares y 594.000 toneladas, según el Banco Central. El cacao Nacional, llamado Arriba, es un grano fino y de aroma con notas frutales y florales. ANECACAO atribuye a Ecuador el 63 % de la producción mundial de ese cacao, que es solo el 12 % del cacao del mundo.",
+    "Junto al Nacional se exporta el CCN-51, un clon ecuatoriano de alta productividad, y semielaborados como pasta, manteca y polvo, además de chocolate. Hay exportadoras de grano, cooperativas con certificación orgánica y de comercio justo, y chocolateras. El EUDR exige trazabilidad hasta la parcela y se aplica desde el 30 de diciembre de 2026."
+  ],
+  "zona": "costa",
+  "altitud": null,
+  "provincias": [
+    "Los Ríos",
+    "Guayas",
+    "Manabí",
+    "Napo"
+  ],
+  "variedades": [
+    "Nacional fino de aroma (Arriba)",
+    "CCN-51",
+    "Cacao orgánico"
+  ],
+  "formatos": [
+    "Saco de 69 kg de cacao seco",
+    "Pasta o licor de cacao",
+    "Manteca de cacao",
+    "Polvo de cacao",
+    "Chocolate de cobertura"
+  ],
+  "temporada": null,
+  "partidas": [
+    {
+      "codigo": "1801.00",
+      "descripcion": "Cacao en grano, entero o partido, crudo o tostado"
+    },
+    {
+      "codigo": "1803.10",
+      "descripcion": "Pasta de cacao sin desgrasar"
+    },
+    {
+      "codigo": "1804.00",
+      "descripcion": "Manteca, grasa y aceite de cacao"
+    },
+    {
+      "codigo": "1805.00",
+      "descripcion": "Cacao en polvo sin azucarar"
+    },
+    {
+      "codigo": "1806",
+      "descripcion": "Chocolate y demás preparaciones alimenticias con cacao"
+    }
+  ],
+  "datos": [
+    {
+      "valor": "4.668 M$",
+      "etiqueta": "exportados de cacao y elaborados en 2025",
+      "fuente": "https://contenido.bce.fin.ec/documentos/Estadisticas/SectorExterno/ComercioExterior/informes/ResultCE_042025.pdf"
+    },
+    {
+      "valor": "594.000 t",
+      "etiqueta": "de cacao y elaborados exportadas en 2025",
+      "fuente": "https://contenido.bce.fin.ec/documentos/Estadisticas/SectorExterno/ComercioExterior/informes/ResultCE_042025.pdf"
+    }
+  ],
+  "requisitosUE": [
+    "Reglamento (UE) 2023/1115 (EUDR): declaración de diligencia debida y geolocalización de la parcela. Se aplica desde el 30/12/2026 a operadores medianos y grandes y desde el 30/06/2027 a micro y pequeñas empresas",
+    "Límites máximos de cadmio en chocolate y productos de cacao (Reglamento (UE) 2023/915)",
+    "Límites máximos de residuos de plaguicidas (Reglamento (CE) n.º 396/2005)",
+    "Producto ecológico: certificación conforme al Reglamento (UE) 2018/848 si se vende como orgánico"
+  ],
+  "productores": [
+    {
+      "nombre": "ANECACAO",
+      "razonSocial": "Asociación Nacional de Exportadores de Cacao del Ecuador",
+      "tipo": "gremio",
+      "ciudad": "Samborondón",
+      "provincia": "Guayas",
+      "descripcion": "Gremio de exportadores de cacao e industrializados. Publica estadísticas, normas de calidad y el listado de sus socios con datos de contacto.",
+      "productos": [
+        "Estadísticas del sector",
+        "Normas de calidad",
+        "Directorio de socios"
+      ],
+      "certificaciones": [],
+      "email": "info@anecacao.com",
+      "telefono": "+593 99 404 2152",
+      "web": "https://anecacao.com",
+      "fuente": "https://anecacao.com/contacto/"
+    },
+    {
+      "nombre": "UNOCACE",
+      "razonSocial": "Unión de Organizaciones Campesinas Cacaoteras",
+      "tipo": "cooperativa",
+      "ciudad": "Milagro",
+      "provincia": "Guayas",
+      "descripcion": "Declara más de 1.200 agricultores orgánicos, 3.682 familias y 3.822 hectáreas sembradas. Comercializa cacao con certificación orgánica de la UE, nacional y de EE. UU.",
+      "productos": [
+        "Cacao en grano",
+        "Cacao orgánico"
+      ],
+      "certificaciones": [
+        "Orgánico UE",
+        "Orgánico nacional",
+        "Orgánico NOP (EE. UU.)"
+      ],
+      "email": "info@unocace.com",
+      "telefono": "+593 99 416 0229",
+      "web": "https://unocace.com",
+      "fuente": "https://unocace.com/contacto/"
+    },
+    {
+      "nombre": "Kallari",
+      "razonSocial": "Asociación Kallari",
+      "tipo": "cooperativa",
+      "ciudad": "Tena",
+      "provincia": "Napo",
+      "descripcion": "Asociación kichwa fundada en 2003 con 850 socios de 21 comunidades. Vende grano, pasta, manteca, polvo y chocolate de cacao Nacional.",
+      "productos": [
+        "Cacao en grano",
+        "Pasta de cacao",
+        "Manteca de cacao",
+        "Polvo de cacao",
+        "Chocolate"
+      ],
+      "certificaciones": [
+        "Fairtrade",
+        "Orgánico UE",
+        "Orgánico NOP (EE. UU.)",
+        "Orgánico Ecuador",
+        "SPG Chakra Amazónica"
+      ],
+      "email": "info@kallari.com.ec",
+      "telefono": "+593 6 284 7050",
+      "web": "https://kallari.com.ec",
+      "fuente": "https://kallari.com.ec/contactos/"
+    },
+    {
+      "nombre": "Fortaleza del Valle",
+      "razonSocial": "Corporación Fortaleza del Valle",
+      "tipo": "cooperativa",
+      "ciudad": "Calceta",
+      "provincia": "Manabí",
+      "descripcion": "Agrupa a cuatro asociaciones de Carrizal-Chone y a más de 1.000 familias. Vende cacao seco Nacional fino de aroma y chocolate.",
+      "productos": [
+        "Cacao seco Nacional",
+        "Chocolate"
+      ],
+      "certificaciones": [
+        "Orgánico UE",
+        "Comercio justo",
+        "BPM"
+      ],
+      "email": "fortalezadelvallecorporacion@gmail.com",
+      "telefono": "+593 98 716 6299",
+      "web": "https://fortalezavalle.org",
+      "fuente": "https://fortalezavalle.org/"
+    },
+    {
+      "nombre": "Eco-Kakao",
+      "razonSocial": "Eco-Kakao S.A.",
+      "tipo": "exportador",
+      "ciudad": "Durán",
+      "provincia": "Guayas",
+      "descripcion": "Exportadora de cacao fino de aroma que adoptó este nombre en 1998. Declara más de 60.000 toneladas anuales; ofrece cacao convencional, certificado y premium.",
+      "productos": [
+        "Cacao convencional",
+        "Cacao certificado",
+        "Cacao premium"
+      ],
+      "certificaciones": [],
+      "email": "info@eco-kakao.com.ec",
+      "telefono": "+593 4 225 0783",
+      "web": "http://www.eco-kakao.com.ec",
+      "fuente": "http://www.eco-kakao.com.ec/"
+    },
+    {
+      "nombre": "Cofinacocoa",
+      "razonSocial": "Chocolates Finos Nacionales Cofina S.A.",
+      "tipo": "exportador",
+      "ciudad": "Durán",
+      "provincia": "Guayas",
+      "descripcion": "Fabrica y comercializa cacao en grano y derivados. Su catálogo incluye licor y manteca de cacao y una sección de marcas propias.",
+      "productos": [
+        "Cacao en grano",
+        "Licor de cacao",
+        "Manteca de cacao"
+      ],
+      "certificaciones": [],
+      "email": "info@cofinacocoa.com",
+      "telefono": "+593 4 259 1979",
+      "web": "http://cofinacocoa.com",
+      "fuente": "http://cofinacocoa.com/"
+    },
+    {
+      "nombre": "Chocolatier",
+      "razonSocial": "Chocolatier S.A.",
+      "tipo": "productor-exportador",
+      "ciudad": "Durán",
+      "provincia": "Guayas",
+      "descripcion": "Empresa familiar con cuatro generaciones en el cacao. Elabora productos de cacao con grano ecuatoriano fino de aroma para chocolateros de todo el mundo.",
+      "productos": [
+        "Productos de cacao elaborados",
+        "Semielaborados de cacao"
+      ],
+      "certificaciones": [],
+      "email": "info@chocolatierworld.com",
+      "telefono": "+593 93 915 5860",
+      "web": "https://es.chocolatierworld.com",
+      "fuente": "https://es.chocolatierworld.com/"
+    },
+    {
+      "nombre": "Aromaexco",
+      "razonSocial": "Aromatic Cocoa Export S.A.",
+      "tipo": "exportador",
+      "ciudad": "Ventanas",
+      "provincia": "Los Ríos",
+      "descripcion": "Exportadora de cacao fino de aroma y certificado, con sede en Ventanas. Declara enfoque en calidad y trazabilidad y relaciones con agricultores.",
+      "productos": [
+        "Cacao fino de aroma",
+        "Cacao certificado"
+      ],
+      "certificaciones": [],
+      "email": "gerencia@aromaexco.com",
+      "telefono": "+593 98 641 8879",
+      "web": "https://aromaexco.com",
+      "fuente": "https://aromaexco.com/"
+    },
+    {
+      "nombre": "Cecao",
+      "razonSocial": null,
+      "tipo": "exportador",
+      "ciudad": null,
+      "provincia": "Guayas",
+      "descripcion": "Exportadora de cacao Nacional fino de aroma con instalaciones en la vía a Milagro.",
+      "productos": [
+        "Cacao Nacional fino de aroma"
+      ],
+      "certificaciones": [],
+      "email": "info@cecao.ec",
+      "telefono": "+593 99 850 0437",
+      "web": "https://www.cecao.ec",
+      "fuente": "https://www.cecao.ec/index.php/contactos/"
+    },
+    {
+      "nombre": "Reycacao Export",
+      "razonSocial": null,
+      "tipo": "exportador",
+      "ciudad": "Ventanas",
+      "provincia": "Los Ríos",
+      "descripcion": "Exportadora de cacao fino de aroma de Ventanas.",
+      "productos": [
+        "Cacao fino de aroma"
+      ],
+      "certificaciones": [],
+      "email": "ventas@reycacaoexport.com",
+      "telefono": "+593 99 716 3972",
+      "web": "https://www.reycacaoexport.com",
+      "fuente": "https://www.reycacaoexport.com/contactanos/"
+    },
+    {
+      "nombre": "Cam Cacao",
+      "razonSocial": null,
+      "tipo": "exportador",
+      "ciudad": "Quito",
+      "provincia": "Pichincha",
+      "descripcion": "Comercializa productos de cacao, con presencia en Quito y Guayaquil.",
+      "productos": [
+        "Productos de cacao"
+      ],
+      "certificaciones": [],
+      "email": "info@camcacao.com",
+      "telefono": "+593 98 358 8197",
+      "web": "https://camcacao.com",
+      "fuente": "https://camcacao.com/contact/"
+    }
+  ]
+}

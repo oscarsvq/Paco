@@ -1,0 +1,42 @@
+---
+import Cabecera from '@/components/Cabecera.astro';
+import Fuentes from '@/components/Fuentes.astro';
+import { anclaDe, guia } from '@/data/guia';
+import { site } from '@/data/site';
+import Base from '@/layouts/Base.astro';
+---
+
+<Base title="Cómo importar de Ecuador a España" description="Pasos, prueba de origen, certificados y controles en frontera para importar productos ecuatorianos, con enlaces a la fuente oficial.">
+  <Cabecera titulo="Cómo importar de Ecuador" intro={`Orientación general revisada el ${site.comprobado}. Antes de cerrar una compra, confirma arancel y controles con tu agente de aduanas.`} />
+  <section class="pt-10 pb-14 lg:pt-16 lg:pb-20">
+    <div class="wrap">
+      <ol class="divide-y divide-linea">
+        {
+          guia.pasos.map(({ titulo, texto, fuentes }, i) => (
+            <li id={`paso-${i + 1}`} class="grid gap-x-10 gap-y-2 py-8 md:grid-cols-[4rem_minmax(0,18rem)_minmax(0,1fr)]">
+              <span class="text-[2.4rem] leading-none font-extrabold text-oceano">{i + 1}</span>
+              <h2 class="bloque-titulo">{titulo}</h2>
+              <div class="max-w-[65ch]"><p>{texto}</p><Fuentes fuentes={fuentes} /></div>
+            </li>
+          ))
+        }
+      </ol>
+    </div>
+  </section>
+  <section class="seccion bg-niebla">
+    <div class="wrap">
+      <h2 class="seccion-titulo max-w-2xl">Controles según el tipo de producto</h2>
+      <div class="mt-8 grid gap-x-16 gap-y-10 md:grid-cols-2">
+        {
+          guia.porCategoria.map(({ categoria, controles, fuentes }) => (
+            <section id={anclaDe(categoria)} aria-labelledby={`t-${anclaDe(categoria)}`}>
+              <h3 id={`t-${anclaDe(categoria)}`} class="bloque-titulo">{categoria}</h3>
+              <ul class="lista mt-3">{controles.map((c) => <li>{c}</li>)}</ul>
+              <Fuentes fuentes={fuentes} />
+            </section>
+          ))
+        }
+      </div>
+    </div>
+  </section>
+</Base>

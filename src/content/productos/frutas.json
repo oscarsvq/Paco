@@ -1,0 +1,275 @@
+{
+  "nombre": "Frutas tropicales",
+  "nombreCorto": "Frutas",
+  "resumen": "Pitahaya, mango, piña, maracuyá y uvilla frescas, más pulpas congeladas. La pitahaya exportó 273 M$ en 2025.",
+  "descripcion": [
+    "La pitahaya es la fruta tropical ecuatoriana que más destaca: 273 millones de dólares y 64.499 toneladas exportadas en 2025, con Palora (Morona Santiago) como zona de referencia para la amarilla. La piña exportó 81 millones de dólares y el mango 57 millones. Se suman maracuyá, guanábana, uvilla y granadilla.",
+    "Las exportadoras venden fruta fresca en caja de cartón y también pulpas congeladas. Estados Unidos recibió 44.300 de las toneladas de pitahaya y la UE, según FreshPlaza, subió de 100 a 7.900 toneladas. Para el importador europeo importan el certificado fitosanitario y el cumplimiento de los límites de residuos de plaguicidas."
+  ],
+  "zona": "costa",
+  "altitud": null,
+  "provincias": [
+    "Guayas",
+    "Morona Santiago",
+    "Manabí"
+  ],
+  "variedades": [
+    "Pitahaya amarilla",
+    "Pitahaya roja",
+    "Mango",
+    "Piña",
+    "Maracuyá",
+    "Guanábana",
+    "Uvilla (physalis)",
+    "Granadilla"
+  ],
+  "formatos": [
+    "Caja de cartón de 2,5 kg (pitahaya)",
+    "A granel",
+    "Pulpa congelada"
+  ],
+  "temporada": "Según el producto; la pitahaya amarilla de Palora tiene su mayor cosecha de enero a marzo",
+  "partidas": [
+    {
+      "codigo": "0810.90",
+      "descripcion": "Pitahaya, maracuyá, guanábana, uvilla y otras frutas frescas"
+    },
+    {
+      "codigo": "0804.50",
+      "descripcion": "Guayabas, mangos y mangostanes frescos o secos"
+    },
+    {
+      "codigo": "0804.30",
+      "descripcion": "Piñas frescas o secas"
+    },
+    {
+      "codigo": "0811.90",
+      "descripcion": "Frutas congeladas, incluidas pulpas sin cocer"
+    }
+  ],
+  "datos": [
+    {
+      "valor": "273 M$",
+      "etiqueta": "exportados de pitahaya en 2025 (64.499 t)",
+      "fuente": "https://www.freshplaza.es/spain/article/9888983/la-potencia-bananera-descubre-la-pitahaya/"
+    },
+    {
+      "valor": "81 M$",
+      "etiqueta": "exportados de piña en 2025 (140.000 t)",
+      "fuente": "https://www.freshplaza.es/spain/article/9888983/la-potencia-bananera-descubre-la-pitahaya/"
+    },
+    {
+      "valor": "57 M$",
+      "etiqueta": "exportados de mango en 2025 (59.000 t)",
+      "fuente": "https://www.freshplaza.es/spain/article/9888983/la-potencia-bananera-descubre-la-pitahaya/"
+    }
+  ],
+  "requisitosUE": [
+    "Certificado fitosanitario del país de origen: la fruta fresca lo necesita, salvo piña, coco, durián, banano y dátil (Comisión Europea, normas de sanidad vegetal)",
+    "Límites máximos de residuos de plaguicidas (Reglamento (CE) n.º 396/2005)",
+    "Producto ecológico: certificación conforme al Reglamento (UE) 2018/848 si se vende como orgánico"
+  ],
+  "productores": [
+    {
+      "nombre": "Fundación Mango Ecuador",
+      "razonSocial": "Fundación Mango Ecuador",
+      "tipo": "gremio",
+      "ciudad": "Guayaquil",
+      "provincia": "Guayas",
+      "descripcion": "Organización sin fines de lucro de productores, exportadores y empacadoras de mango. Publica estadísticas, la lista de exportadores y su programa de monitoreo.",
+      "productos": [
+        "Mango",
+        "Estadísticas y exportaciones"
+      ],
+      "certificaciones": [],
+      "email": "info@mangoecuador.org",
+      "telefono": "+593 4 213 6329",
+      "web": "https://mangoecuador.org",
+      "fuente": "https://mangoecuador.org/"
+    },
+    {
+      "nombre": "Palora Exporter",
+      "razonSocial": "Palora Exporter Cía. Ltda.",
+      "tipo": "exportador",
+      "ciudad": "Palora",
+      "provincia": "Morona Santiago",
+      "descripcion": "Exportadora con oficina en Palora y empacadora en la vía Palora–Sangay. Su catálogo incluye pitahaya amarilla y blanca, granadilla, yuca y eddo.",
+      "productos": [
+        "Pitahaya amarilla",
+        "Pitahaya blanca",
+        "Granadilla",
+        "Yuca",
+        "Eddo"
+      ],
+      "certificaciones": [],
+      "email": "info@paloraexporter.com",
+      "telefono": "+593 99 168 9171",
+      "web": "https://paloraexporter.com",
+      "fuente": "https://paloraexporter.com/es/contactanos/"
+    },
+    {
+      "nombre": "PitaWorld",
+      "razonSocial": null,
+      "tipo": "productor-exportador",
+      "ciudad": "Arapicos (Palora)",
+      "provincia": "Morona Santiago",
+      "descripcion": "Finca de 16 hectáreas en Arapicos, con 200.000 kg de pitahaya amarilla al año y centro de acopio propio con trazabilidad.",
+      "productos": [
+        "Pitahaya amarilla"
+      ],
+      "certificaciones": [
+        "BPA"
+      ],
+      "email": "pitaworld@outlook.de",
+      "telefono": "+593 98 422 1431",
+      "web": "https://www.amazonianpitahaya.com",
+      "fuente": "https://www.amazonianpitahaya.com/"
+    },
+    {
+      "nombre": "Asociación de Productores y Comercialización de Pitahaya Palora",
+      "razonSocial": "Asociación de Productores y Comercialización de Pitahaya y Otros Productos Palora",
+      "tipo": "cooperativa",
+      "ciudad": "Palora",
+      "provincia": "Morona Santiago",
+      "descripcion": "Asociación de productores de pitahaya amarilla de Palora. El directorio del Ministerio de Agricultura declara una capacidad de 1.065 toneladas.",
+      "productos": [
+        "Pitahaya amarilla"
+      ],
+      "certificaciones": [
+        "BPA"
+      ],
+      "email": "junglefruitspalora@gmail.com",
+      "telefono": "+593 98 976 7655",
+      "web": null,
+      "fuente": "https://pidara.mag.gob.ec/directorio/asociacion-de-productores-y-comercializacion-de-pitahaya-y-otros-productos-palora-pitahaya-amarilla/"
+    },
+    {
+      "nombre": "Bresson",
+      "razonSocial": "Bresson S.A.",
+      "tipo": "productor-exportador",
+      "ciudad": "Guayaquil",
+      "provincia": "Guayas",
+      "descripcion": "Productor, exportador y empacador de fruta tropical con planta en Chongón. Trabaja mango orgánico y convencional y pitahaya.",
+      "productos": [
+        "Mango",
+        "Mango orgánico",
+        "Pitahaya"
+      ],
+      "certificaciones": [],
+      "email": "info@bresson.ec",
+      "telefono": "+593 4 600 5231",
+      "web": "https://bresson.ec",
+      "fuente": "https://bresson.ec/"
+    },
+    {
+      "nombre": "FruPro",
+      "razonSocial": null,
+      "tipo": "productor-exportador",
+      "ciudad": "Quito",
+      "provincia": "Pichincha",
+      "descripcion": "Empresa ecuatoriana de cultivo, procesamiento y exportación de fruta exótica. Ofrece fruta fresca y productos procesados.",
+      "productos": [
+        "Pitahaya",
+        "Maracuyá",
+        "Guanábana",
+        "Uvilla",
+        "Granadilla",
+        "Naranjilla",
+        "Tomate de árbol"
+      ],
+      "certificaciones": [],
+      "email": "sales@frupro.ec",
+      "telefono": "+593 95 899 6915",
+      "web": "https://frupro.ec",
+      "fuente": "https://frupro.ec/"
+    },
+    {
+      "nombre": "Mercumex Global",
+      "razonSocial": null,
+      "tipo": "exportador",
+      "ciudad": "Quito",
+      "provincia": "Pichincha",
+      "descripcion": "Exportadora de pitahaya amarilla y roja, banano Cavendish y frutas exóticas, además de pulpas y polvos de fruta. Vende en FOB o CIF.",
+      "productos": [
+        "Pitahaya amarilla y roja",
+        "Maracuyá",
+        "Granadilla",
+        "Tomate de árbol",
+        "Pulpa de maracuyá",
+        "Pulpa de guanábana"
+      ],
+      "certificaciones": [],
+      "email": "comercial@mercumexglobal.com",
+      "telefono": "+593 99 052 2358",
+      "web": "https://mercumexglobal.com",
+      "fuente": "https://mercumexglobal.com/"
+    },
+    {
+      "nombre": "Emipulp",
+      "razonSocial": "Emipulp S.A.",
+      "tipo": "exportador",
+      "ciudad": "Calceta",
+      "provincia": "Manabí",
+      "descripcion": "Empacadora y exportadora de fruta en Calceta, cantón Bolívar. Vende pitahaya y pulpa de fruta; declara exportaciones a Estados Unidos.",
+      "productos": [
+        "Pitahaya",
+        "Pulpa de fruta"
+      ],
+      "certificaciones": [],
+      "email": "ventas@emipulp.com",
+      "telefono": "+593 98 473 9581",
+      "web": "https://www.emipulp.com",
+      "fuente": "https://www.emipulp.com/"
+    },
+    {
+      "nombre": "Inti Tropicals",
+      "razonSocial": null,
+      "tipo": "exportador",
+      "ciudad": null,
+      "provincia": null,
+      "descripcion": "Exportadora de pitahaya y frutas exóticas.",
+      "productos": [
+        "Pitahaya",
+        "Frutas exóticas"
+      ],
+      "certificaciones": [],
+      "email": "sales@intitropicals.com",
+      "telefono": "+593 98 291 5566",
+      "web": "https://intitropicals.com",
+      "fuente": "https://intitropicals.com/"
+    },
+    {
+      "nombre": "Green Line Products",
+      "razonSocial": null,
+      "tipo": "exportador",
+      "ciudad": "Pedro Carbo",
+      "provincia": "Guayas",
+      "descripcion": "Exportadora de pitahaya roja y frutas exóticas de Pedro Carbo.",
+      "productos": [
+        "Pitahaya roja",
+        "Frutas exóticas"
+      ],
+      "certificaciones": [],
+      "email": "info@greenlineproductsec.com",
+      "telefono": "+593 93 971 7938",
+      "web": "https://greenlineproductsec.com",
+      "fuente": "https://greenlineproductsec.com/"
+    },
+    {
+      "nombre": "Luma Export",
+      "razonSocial": null,
+      "tipo": "exportador",
+      "ciudad": "Rocafuerte",
+      "provincia": "Manabí",
+      "descripcion": "Exportadora de pitahaya con departamento comercial para Europa.",
+      "productos": [
+        "Pitahaya"
+      ],
+      "certificaciones": [],
+      "email": "sales-europe@lumaexport.com",
+      "telefono": "+34 656 908 822",
+      "web": "https://www.lumaexport.com",
+      "fuente": "https://www.lumaexport.com/"
+    }
+  ]
+}

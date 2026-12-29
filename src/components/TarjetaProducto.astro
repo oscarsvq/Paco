@@ -1,0 +1,23 @@
+---
+import { Picture } from 'astro:assets';
+import type { Producto } from '@/data/catalogo';
+import { foto } from '@/data/fotos';
+
+interface Props {
+  producto: Producto;
+  class?: string;
+  sizes?: string;
+}
+const { producto, class: clase, sizes = '(min-width: 1024px) 25vw, 50vw' } = Astro.props;
+const { id, data } = producto;
+const { src } = foto(id);
+const n = data.productores.length;
+---
+
+<a href={`/productos/${id}`} class:list={['group relative block overflow-hidden rounded-pieza bg-tinta text-white', clase]}>
+  <Picture src={src} alt="" formats={['avif', 'webp']} widths={[320, 480, 720, 1080]} sizes={sizes} pictureAttributes={{ class: 'absolute inset-0' }} class="size-full object-cover transition-transform duration-500 group-hover:scale-[1.03]" style={`view-transition-name: foto-${id}`} />
+  <span class="absolute inset-x-0 bottom-0 bg-tinta px-3.5 py-2.5 sm:px-4 sm:py-3">
+    <span class="block text-[1.05rem] leading-[1.15] font-bold underline-offset-4 group-hover:underline sm:text-[1.2rem]">{data.nombre}</span>
+    <span class="mt-0.5 block text-[0.92rem] leading-snug text-white/85">{n} contactos</span>
+  </span>
+</a>

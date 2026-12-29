@@ -1,0 +1,184 @@
+{
+  "nombre": "Atún y conservas de pescado",
+  "nombreCorto": "Atún",
+  "resumen": "Conservas de atún, lomos precocidos y congelados de plantas de Manabí y Guayas para importadores de la UE.",
+  "descripcion": [
+    "Ecuador es el segundo exportador mundial de atún procesado y en conserva, después de Tailandia. En 2025 vendió 1.755 millones de dólares al exterior, con 360.417 toneladas, un 11,2 % más en valor que en 2024, según datos del Banco Central del Ecuador difundidos por la CEIPA. Las conservas fueron el 81 % del valor exportado.",
+    "La industria se concentra en Manabí (Manta, Jaramijó, Montecristi), Guayas y Santa Elena. Fabrica conservas en aceite, agua o salsa, bolsas flexibles y lomos precocidos congelados, también con marca blanca. La Unión Europea compró el 63 % del valor exportado en 2025 y es el principal destino del sector."
+  ],
+  "zona": "mar",
+  "altitud": {
+    "min": 0,
+    "max": 0
+  },
+  "provincias": [
+    "Manabí",
+    "Guayas",
+    "Santa Elena"
+  ],
+  "variedades": [
+    "Listado (Katsuwonus pelamis)",
+    "Atún aleta amarilla (Thunnus albacares)",
+    "Patudo (Thunnus obesus)"
+  ],
+  "formatos": [
+    "Lata en aceite, agua o salsa",
+    "Bolsa flexible (pouch)",
+    "Lomos precocidos congelados",
+    "Marca blanca"
+  ],
+  "temporada": "Todo el año",
+  "partidas": [
+    {
+      "codigo": "1604.14",
+      "descripcion": "Atunes, listados y bonitos preparados o en conserva, enteros o en trozos"
+    },
+    {
+      "codigo": "0303.43",
+      "descripcion": "Listados congelados, excepto hígados, huevas y lechas"
+    }
+  ],
+  "datos": [
+    {
+      "valor": "1.755 M$",
+      "etiqueta": "exportados en 2025, un 11,2 % más que en 2024",
+      "fuente": "https://ceipa.com.ec/2026/03/03/ecuador-exporto-1-755-millones-en-atun-durante-2025-el-mercado-de-la-union-europea-significo-el-63-del-valor-total/"
+    },
+    {
+      "valor": "63 %",
+      "etiqueta": "del valor exportado en 2025 fue a la Unión Europea",
+      "fuente": "https://ceipa.com.ec/2026/03/03/ecuador-exporto-1-755-millones-en-atun-durante-2025-el-mercado-de-la-union-europea-significo-el-63-del-valor-total/"
+    }
+  ],
+  "requisitosUE": [
+    "Planta autorizada por la autoridad competente de Ecuador e incluida en la lista de establecimientos de terceros países de la UE.",
+    "Certificado sanitario oficial de cada envío con control fronterizo en la UE (Reglamento (UE) 2017/625).",
+    "Certificado de captura de la pesca INDNR para atún capturado en el mar (Reglamento (CE) 1005/2008).",
+    "Control de histamina en especies escómbridas, como el atún (Reglamento (CE) 2073/2005).",
+    "Límites de contaminantes como el mercurio (Reglamento (UE) 2023/915).",
+    "Etiquetado con denominación comercial, nombre científico, método de producción y zona de captura (Reglamento (UE) 1379/2013)."
+  ],
+  "productores": [
+    {
+      "nombre": "Cámara Ecuatoriana de Industriales y Procesadores Atuneros (CEIPA)",
+      "razonSocial": null,
+      "tipo": "gremio",
+      "ciudad": "Manta",
+      "provincia": "Manabí",
+      "descripcion": "Representa a 12 empresas de la cadena del atún en Ecuador y publica estadísticas anuales de exportación, con la mayoría de sus plantas en Manabí, Guayas y Santa Elena.",
+      "productos": [
+        "Estadísticas del sector",
+        "Directorio de socios"
+      ],
+      "certificaciones": [],
+      "email": "ceipa@ceipa.com.ec",
+      "telefono": "+593 5 262 0586",
+      "web": "https://ceipa.com.ec",
+      "fuente": "https://ceipa.com.ec/contacto/"
+    },
+    {
+      "nombre": "Asiservy",
+      "razonSocial": "Asiservy S.A.",
+      "tipo": "productor-exportador",
+      "ciudad": "Jaramijó",
+      "provincia": "Manabí",
+      "descripcion": "Empresa familiar con 23 años de experiencia en elaboración y comercialización de productos del mar. Su planta principal está en el km 5,5 de la vía Manta–Rocafuerte.",
+      "productos": [
+        "Conservas de atún",
+        "Productos del mar"
+      ],
+      "certificaciones": [],
+      "email": "info@asiservy.com",
+      "telefono": "+593 5 370 1250",
+      "web": "https://www.asiservy.com",
+      "fuente": "https://www.asiservy.com/contacto/"
+    },
+    {
+      "nombre": "Puertomar",
+      "razonSocial": "PUERTOMAR S.A.",
+      "tipo": "productor-exportador",
+      "ciudad": "Jaramijó",
+      "provincia": "Manabí",
+      "descripcion": "Fabrica conservas de atún y sardina en su planta de Jaramijó y pesca en el Pacífico. Ofrece lata, vidrio y bolsa de 1 kg, su marca Don Sancho y producción para terceros.",
+      "productos": [
+        "Conservas de atún",
+        "Conservas de sardina",
+        "Marca blanca"
+      ],
+      "certificaciones": [],
+      "email": "info@puertomar.com.ec",
+      "telefono": null,
+      "web": "https://puertomar.com.ec",
+      "fuente": "https://puertomar.com.ec/"
+    },
+    {
+      "nombre": "Tecopesca",
+      "razonSocial": "Técnica y Comercio de la Pesca C.A.",
+      "tipo": "productor-exportador",
+      "ciudad": "Jaramijó",
+      "provincia": "Manabí",
+      "descripcion": "Empresa de capital ecuatoriano creada en Manta en 1999. Elabora conservas de atún y comercializa las marcas Tunalia, Oromar y Friscku desde su planta en el km 4,5 de la vía Manta–Rocafuerte.",
+      "productos": [
+        "Conservas de atún",
+        "Marcas Tunalia, Oromar y Friscku"
+      ],
+      "certificaciones": [],
+      "email": "info@tecopesca.com",
+      "telefono": "+593 5 238 9130",
+      "web": "https://www.tecopesca.com",
+      "fuente": "http://www.tecopesca.com/"
+    },
+    {
+      "nombre": "Promopesca",
+      "razonSocial": null,
+      "tipo": "productor-exportador",
+      "ciudad": null,
+      "provincia": "Manabí",
+      "descripcion": "Procesa conservas de pescado y exporta a mercados internacionales. Su planta está en el km 4,5 de la vía Manta–Montecristi y atiende de lunes a viernes de 8:00 a 17:00.",
+      "productos": [
+        "Conservas de atún"
+      ],
+      "certificaciones": [
+        "MSC",
+        "BSCI",
+        "BASC",
+        "Dolphin Safe",
+        "HACCP"
+      ],
+      "email": "promopesca@promopesca.com.ec",
+      "telefono": "+593 5 370 0825",
+      "web": "http://www.promopesca.com.ec",
+      "fuente": "http://www.promopesca.com.ec/certificaciones/"
+    },
+    {
+      "nombre": "Eurofish",
+      "razonSocial": null,
+      "tipo": "productor-exportador",
+      "ciudad": "Manta",
+      "provincia": "Manabí",
+      "descripcion": "Procesador de atún con sede en La Pradera, Manta. Suministra conservas, bolsas, lomos congelados, atún ultracongelado, comida húmeda para mascotas e ingredientes marinos.",
+      "productos": [
+        "Conservas de atún",
+        "Lomos congelados",
+        "Comida húmeda para mascotas"
+      ],
+      "certificaciones": [
+        "Dolphin Safe",
+        "BRCGS",
+        "IFS Food",
+        "BASC",
+        "HACCP",
+        "SEDEX/SMETA",
+        "BSCI",
+        "ISO 9001:2015",
+        "MSC (cadena de custodia)",
+        "Friend of the Sea",
+        "OU Kosher"
+      ],
+      "email": "info@eurofish.com.ec",
+      "telefono": "+593 5 257 8950",
+      "web": "https://www.eurofish.com.ec",
+      "fuente": "https://www.eurofish.com.ec/contact/"
+    }
+  ]
+}

@@ -1,0 +1,206 @@
+{
+  "nombre": "Café",
+  "nombreCorto": "Café",
+  "resumen": "Café arábica y robusta de Ecuador, en verde, tostado y soluble, procedente de Loja, Zamora Chinchipe y Manabí.",
+  "descripcion": [
+    "Ecuador cultiva café arábica en Loja, Zamora Chinchipe y Manabí, y robusta en la Amazonía; Manabí, Sucumbíos, Orellana y Loja destacan por superficie. El cultivo está presente en 23 de las 24 provincias y el 97 % de las fincas tienen menos de cinco hectáreas, según el Ministerio de Agricultura. La caficultura tiene un rendimiento medio de 0,43 toneladas por hectárea.",
+    "Las exportaciones de café y elaborados sumaron 150,5 millones de dólares en 2025, y el café industrializado (soluble y liofilizado) fue el 85,8 % del total. El grano verde exportado cae por la menor cosecha y el mayor consumo interno, según ANECAFÉ, de modo que conviene pedir disponibilidad con antelación."
+  ],
+  "zona": "sierra",
+  "altitud": {
+    "min": 0,
+    "max": 2100
+  },
+  "provincias": [
+    "Loja",
+    "Zamora Chinchipe",
+    "Manabí",
+    "Orellana",
+    "Sucumbíos"
+  ],
+  "variedades": [
+    "Arábica (Caturra, Catimor, Bourbon, Típica)",
+    "Robusta"
+  ],
+  "formatos": [
+    "Café verde en sacos de 60 kg",
+    "Café pergamino",
+    "Café tostado en grano o molido",
+    "Café soluble liofilizado y atomizado",
+    "Marca blanca"
+  ],
+  "temporada": null,
+  "partidas": [
+    {
+      "codigo": "0901.11",
+      "descripcion": "Café sin tostar ni descafeinar"
+    },
+    {
+      "codigo": "0901.21",
+      "descripcion": "Café tostado sin descafeinar"
+    },
+    {
+      "codigo": "2101.11",
+      "descripcion": "Extractos, esencias y concentrados de café"
+    }
+  ],
+  "datos": [
+    {
+      "valor": "150 M$",
+      "etiqueta": "exportados de café y elaborados en 2025, un 3,8 % más que en 2024",
+      "fuente": "https://contenido.bce.fin.ec/documentos/Administracion/EvolEconEcu_2025pers2026.pdf"
+    },
+    {
+      "valor": "85,8 %",
+      "etiqueta": "de esas exportaciones fue café industrializado en 2025",
+      "fuente": "https://www.elproductor.com/articulo/cafe-ecuatoriano-las-exportaciones-industriales-crecen-pero-la-produccion-nacional-cae"
+    },
+    {
+      "valor": "97 %",
+      "etiqueta": "de las fincas cafeteras tienen menos de cinco hectáreas",
+      "fuente": "https://www.elproductor.com/articulo/cafe-ecuatoriano-las-exportaciones-industriales-crecen-pero-la-produccion-nacional-cae"
+    }
+  ],
+  "requisitosUE": [
+    "Reglamento de deforestación (EUDR, Reglamento (UE) 2023/1115): el café no debe proceder de tierras deforestadas después del 31/12/2020 y se geolocalizan las parcelas. Se aplica desde el 30/12/2026 a medianas y grandes empresas y desde el 30/06/2027 a micro y pequeñas. Ecuador figura en riesgo estándar.",
+    "Límites máximos de residuos de plaguicidas (Reglamento (CE) 396/2005).",
+    "Límites de contaminantes como la ocratoxina A (Reglamento (UE) 2023/915).",
+    "Certificación ecológica conforme al Reglamento (UE) 2018/848 si se vende como ecológico.",
+    "Etiquetado conforme al Reglamento (UE) 1169/2011 en café tostado y soluble."
+  ],
+  "productores": [
+    {
+      "nombre": "Asociación Nacional Ecuatoriana de Café (ANECAFÉ)",
+      "razonSocial": null,
+      "tipo": "gremio",
+      "ciudad": "Manta",
+      "provincia": "Manabí",
+      "descripcion": "Organización sin ánimo de lucro fundada en 1983 que promueve el café ecuatoriano en mercados internacionales. Publica estadísticas anuales de exportación y organiza el concurso Taza Dorada.",
+      "productos": [
+        "Estadísticas de exportación",
+        "Concurso Taza Dorada"
+      ],
+      "certificaciones": [],
+      "email": "anecafe@aiisat.net",
+      "telefono": "+593 99 901 4857",
+      "web": "https://anecafe-ecuador.com",
+      "fuente": "https://anecafe-ecuador.com/"
+    },
+    {
+      "nombre": "APECAP",
+      "razonSocial": "Asociación Agroartesanal de Productores Ecológicos de Palanda y Chinchipe",
+      "tipo": "cooperativa",
+      "ciudad": "Palanda",
+      "provincia": "Zamora Chinchipe",
+      "descripcion": "Asociación comunitaria constituida en 2002, con más de 180 socios. Exporta café pergamino arábica de 1.200 a 1.800 m, con certificaciones orgánica y de comercio justo, y vende café tostado.",
+      "productos": [
+        "Café pergamino arábica",
+        "Café tostado y molido"
+      ],
+      "certificaciones": [
+        "Orgánico",
+        "Comercio justo"
+      ],
+      "email": "asociacion.apecap@gmail.com",
+      "telefono": "+593 98 858 5079",
+      "web": "https://apecapecuador.org",
+      "fuente": "https://apecapecuador.org/"
+    },
+    {
+      "nombre": "Cafesure",
+      "razonSocial": "Cafesure S.A.S. B.I.C.",
+      "tipo": "exportador",
+      "ciudad": "Loja",
+      "provincia": "Loja",
+      "descripcion": "Selecciona microlotes de arábica de productores del sur de Ecuador, a 1.600–2.100 m, y los exporta a tostadores de especialidad. También ofrece café tostado bajo pedido y marca blanca.",
+      "productos": [
+        "Café verde de especialidad",
+        "Café tostado",
+        "Marca blanca"
+      ],
+      "certificaciones": [],
+      "email": "info@cafesureexport.com",
+      "telefono": "+593 96 737 0614",
+      "web": "https://cafesureexport.com",
+      "fuente": "https://cafesureexport.com/es/contacto"
+    },
+    {
+      "nombre": "Café San Sebas",
+      "razonSocial": null,
+      "tipo": "exportador",
+      "ciudad": "Loja",
+      "provincia": "Loja",
+      "descripcion": "Tuesta y exporta café de altura de Loja, con mezclas arábicas de Cariamanga, Quilanga, Olmedo, Chaguarpamba y Alamor. Publica fichas técnicas del producto final y del grano verde.",
+      "productos": [
+        "Café tostado y molido",
+        "Café verde de exportación"
+      ],
+      "certificaciones": [],
+      "email": "info@sansebasecuador.com",
+      "telefono": "+593 99 561 7968",
+      "web": "https://sansebasecuador.com",
+      "fuente": "https://sansebasecuador.com/contacto/"
+    },
+    {
+      "nombre": "Cafecom",
+      "razonSocial": "Cafecom S.A.",
+      "tipo": "productor-exportador",
+      "ciudad": "Daule",
+      "provincia": "Guayas",
+      "descripcion": "Nace en 1982 en Loja exportando café verde. Hoy desarrolla marcas privadas de café tostado o soluble con arábica y robusta. Su planta está en el km 10,5 de la vía a Daule.",
+      "productos": [
+        "Café tostado",
+        "Café soluble",
+        "Marcas privadas"
+      ],
+      "certificaciones": [],
+      "email": "pedidos@cafecom.ec",
+      "telefono": "+593 4 225 9730",
+      "web": "https://cafecom.ec",
+      "fuente": "https://cafecom.ec/"
+    },
+    {
+      "nombre": "ELCAFÉ C.A.",
+      "razonSocial": null,
+      "tipo": "productor-exportador",
+      "ciudad": null,
+      "provincia": "Manabí",
+      "descripcion": "Productora ecuatoriana de café soluble desde 1977 para el mercado nacional e internacional. Tiene planta de liofilización en Montecristi y fabrica marcas propias y privadas.",
+      "productos": [
+        "Café soluble atomizado",
+        "Café soluble liofilizado"
+      ],
+      "certificaciones": [
+        "HACCP",
+        "ISO 9001",
+        "Rainforest Alliance",
+        "FSSC 22000",
+        "4C",
+        "IFS Food",
+        "ISO 50001",
+        "ISO 14001",
+        "Orgánico"
+      ],
+      "email": "instant@cafeelcafe.com",
+      "telefono": null,
+      "web": "https://cafeelcafe.com",
+      "fuente": "https://cafeelcafe.com/"
+    },
+    {
+      "nombre": "Café NI´IPE",
+      "razonSocial": null,
+      "tipo": "exportador",
+      "ciudad": "Portoviejo",
+      "provincia": "Manabí",
+      "descripcion": "Emprendimiento de productores y artesanos de Manabí dedicado al comercio exterior de café arábica ecuatoriano. Declara una capacidad de unas 10 toneladas métricas al mes.",
+      "productos": [
+        "Café arábica 100 %"
+      ],
+      "certificaciones": [],
+      "email": null,
+      "telefono": "+593 98 005 7877",
+      "web": "https://ni-ipe.com",
+      "fuente": "https://ni-ipe.com/"
+    }
+  ]
+}

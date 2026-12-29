@@ -1,0 +1,77 @@
+---
+import Buscador from '@/components/Buscador.astro';
+import CorteEcuador from '@/components/CorteEcuador.astro';
+import Mosaico from '@/components/Mosaico.astro';
+import { obtenerDirectorio, obtenerProductos } from '@/data/catalogo';
+import { guia } from '@/data/guia';
+import { site } from '@/data/site';
+import Base from '@/layouts/Base.astro';
+
+const productos = await obtenerProductos();
+const directorio = await obtenerDirectorio();
+const conCorreo = directorio.filter(({ productor }) => productor.email).length;
+---
+
+<Base
+  title={site.nombre}
+  description={`Importar de Ecuador: ${productos.length} productos y ${directorio.length} productores y exportadores con correo, teléfono y web.`}
+  jsonLd={[{ '@type': 'WebSite', name: site.nombre, description: site.descripcion, inLanguage: 'es', url: Astro.site?.href }]}
+>
+  <section class="sobre-sol overflow-hidden bg-sol">
+    <div class="wrap relative z-10 pt-9 pb-8 sm:pt-14 lg:pt-16 lg:pb-0">
+      <h1 class="titular max-w-[13ch] lg:max-w-[15ch]">De nuestra tierra al cielo</h1>
+      <p class="mt-5 max-w-xl text-[1.15rem] leading-relaxed">
+        Importa de Ecuador tratando con quien produce: {productos.length} productos y {directorio.length} empresas y asociaciones, {conCorreo} con correo directo.
+      </p>
+      <div class="mt-7"><Buscador /></div>
+    </div>
+    <div class="lg:mt-3 xl:-mt-24"><CorteEcuador /></div>
+  </section>
+
+  <section class="seccion">
+    <div class="wrap">
+      <h2 class="seccion-titulo max-w-2xl">Elige un producto y verás quién lo exporta</h2>
+      <div class="mt-8 lg:mt-10"><Mosaico /></div>
+    </div>
+  </section>
+
+  <section class="seccion bg-niebla">
+    <div class="wrap grid gap-x-16 gap-y-8 lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)]">
+      <div>
+        <h2 class="seccion-titulo">Del primer correo al despacho en aduana</h2>
+        <p class="mt-5 max-w-md">La guía explica cada paso con su fuente oficial, incluidos los controles propios de cada tipo de producto.</p>
+        <a href="/como-importar" class="boton-oceano mt-6">Leer la guía de importación</a>
+      </div>
+      <ol class="divide-y divide-linea border-y border-linea">
+        {
+          guia.pasos.map(({ titulo }, i) => (
+            <li>
+              <a href={`/como-importar#paso-${i + 1}`} class="group flex min-h-14 items-baseline gap-5 py-3.5">
+                <span class="w-6 text-[1.3rem] font-bold text-oceano">{i + 1}</span>
+                <span class="text-[1.15rem] font-semibold underline-offset-4 group-hover:underline">{titulo}</span>
+              </a>
+            </li>
+          ))
+        }
+      </ol>
+    </div>
+  </section>
+
+  <section class="sobre-oscuro seccion bg-oceano text-white">
+    <div class="wrap">
+      <h2 class="seccion-titulo max-w-2xl">Consulados del Ecuador en España</h2>
+      <ul class="mt-8 grid gap-x-10 gap-y-8 sm:grid-cols-2 lg:grid-cols-5 lg:gap-x-6">
+        {
+          guia.consulados.map(({ ciudad, telefono, email }) => (
+            <li>
+              <h3 class="bloque-titulo">{ciudad}</h3>
+              {telefono && <a href={`tel:${telefono.replaceAll(' ', '')}`} class="mt-1 flex min-h-11 items-center underline-offset-4 hover:underline">{telefono}</a>}
+              {email && <a href={`mailto:${email}`} class="flex min-h-11 items-center underline underline-offset-4 hover:text-sol lg:text-[0.88rem] xl:text-[0.95rem]"><span>{email.split('@')[0]}<wbr />@{email.split('@')[1]}</span></a>}
+            </li>
+          ))
+        }
+      </ul>
+      <a href="/contacto" class="boton-sol mt-9">Ver direcciones y otros organismos</a>
+    </div>
+  </section>
+</Base>

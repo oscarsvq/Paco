@@ -1,0 +1,216 @@
+{
+  "nombre": "Banano y plátano",
+  "nombreCorto": "Banano",
+  "resumen": "Ecuador es el primer exportador mundial de banano: 378 millones de cajas en 2025. Se compra por semana de embarque, calibre y marca.",
+  "descripcion": [
+    "Ecuador es el mayor exportador de banano del mundo. En 2025 envió 378,41 millones de cajas y cubrió el 25 % de las importaciones de banano y plátano de la UE. La fruta es sobre todo Cavendish, cultivada en la costa y embarcada por Guayaquil, Posorja y Puerto Bolívar. AEBE agrupa a más del 70 % de los exportadores.",
+    "El importador compra por programa semanal: semana de embarque, calibre, marca e Incoterm. La caja pesa entre 18 y 19,5 kg y viaja en contenedor refrigerado. El plátano se vende aparte: 203 millones de dólares y 226.000 toneladas en 2025. En diciembre de 2025 se confirmó la presencia de Fusarium R4T en Ecuador y se activaron medidas de emergencia."
+  ],
+  "zona": "costa",
+  "altitud": {
+    "min": 0,
+    "max": 300
+  },
+  "provincias": [
+    "Los Ríos",
+    "Guayas",
+    "El Oro"
+  ],
+  "variedades": [
+    "Cavendish (Williams, Valery)",
+    "Banano orgánico",
+    "Banano rojo",
+    "Banano mini (baby)",
+    "Plátano verde"
+  ],
+  "formatos": [
+    "Caja 22XU de 18,14 kg",
+    "Caja de 19,50 kg (43 lb)",
+    "Contenedor refrigerado de 40 pies HC"
+  ],
+  "temporada": "Todo el año",
+  "partidas": [
+    {
+      "codigo": "0803.90",
+      "descripcion": "Bananas frescas o secas, excepto plátanos"
+    },
+    {
+      "codigo": "0803.10",
+      "descripcion": "Plátanos frescos o secos"
+    }
+  ],
+  "datos": [
+    {
+      "valor": "4.262 M$",
+      "etiqueta": "exportados de banano y plátano en 2025",
+      "fuente": "https://contenido.bce.fin.ec/documentos/Estadisticas/SectorExterno/ComercioExterior/informes/ResultCE_042025.pdf"
+    },
+    {
+      "valor": "378,41 M",
+      "etiqueta": "cajas de banano exportadas en 2025",
+      "fuente": "https://www.agrolatam.com/agricultura-latam/ecuador-cerro-2025-con-378-millones-de-cajas-de-banano-exportadas/"
+    },
+    {
+      "valor": "25 %",
+      "etiqueta": "de las importaciones de banano y plátano de la UE en 2025 venía de Ecuador",
+      "fuente": "https://www.freshplaza.es/spain/article/9888983/la-potencia-bananera-descubre-la-pitahaya/"
+    }
+  ],
+  "requisitosUE": [
+    "Normas de comercialización del banano: calidad, calibre y madurez (Reglamento de Ejecución (UE) n.º 1333/2011)",
+    "Límites máximos de residuos de plaguicidas (Reglamento (CE) n.º 396/2005)",
+    "El banano está exento de certificado fitosanitario para entrar en la UE (normas de sanidad vegetal de la Comisión Europea)",
+    "Producto ecológico: certificación conforme al Reglamento (UE) 2018/848 si se vende como orgánico"
+  ],
+  "productores": [
+    {
+      "nombre": "AEBE",
+      "razonSocial": "Asociación de Exportadores de Banano del Ecuador",
+      "tipo": "gremio",
+      "ciudad": "Guayaquil",
+      "provincia": "Guayas",
+      "descripcion": "Gremio que agrupa a más del 70 % de los exportadores de banano de Ecuador. Publica estadísticas del sector y mantiene un observatorio de datos.",
+      "productos": [
+        "Estadísticas del sector",
+        "Directorio de asociados"
+      ],
+      "certificaciones": [],
+      "email": "communications@aebe.com.ec",
+      "telefono": "+593 4 268 3200",
+      "web": "https://www.aebe.com.ec",
+      "fuente": "https://www.aebe.com.ec/?lang=en"
+    },
+    {
+      "nombre": "Napofinca",
+      "razonSocial": null,
+      "tipo": "exportador",
+      "ciudad": "Guayaquil",
+      "provincia": "Guayas",
+      "descripcion": "Exportadora de banano y plátano con oficina en Guayaquil. Ofrece también asesoría técnica para la siembra de banano y plátano verde.",
+      "productos": [
+        "Banano",
+        "Plátano"
+      ],
+      "certificaciones": [],
+      "email": "info@napofinca.com.ec",
+      "telefono": "+593 96 866 8699",
+      "web": "https://napofinca.com.ec",
+      "fuente": "https://napofinca.com.ec/en/contact-us-at-a-banana-and-plantain-exporting-company/"
+    },
+    {
+      "nombre": "Mavanni",
+      "razonSocial": null,
+      "tipo": "exportador",
+      "ciudad": "Guayaquil",
+      "provincia": "Guayas",
+      "descripcion": "Exportadora con sede en Guayaquil que declara más de 36 años de experiencia. Desarrolla productos a medida del mercado de destino.",
+      "productos": [
+        "Banano premium"
+      ],
+      "certificaciones": [
+        "BASC"
+      ],
+      "email": "connect@mavanniec.com",
+      "telefono": "+593 96 773 7216",
+      "web": "https://mavanniec.com",
+      "fuente": "https://mavanniec.com/en/"
+    },
+    {
+      "nombre": "Bafruext",
+      "razonSocial": "BAFRUEXT S.A.",
+      "tipo": "exportador",
+      "ciudad": "Machala",
+      "provincia": "El Oro",
+      "descripcion": "Compañía exportadora de banano y fruta tropical con oficina en Puerto Bolívar. Su web muestra galerías de banano, cacao y frutas tropicales.",
+      "productos": [
+        "Banano",
+        "Cacao",
+        "Frutas tropicales"
+      ],
+      "certificaciones": [],
+      "email": "info@bafruexport.com",
+      "telefono": null,
+      "web": "https://bafruexport.com",
+      "fuente": "https://bafruexport.com/contactenos/"
+    },
+    {
+      "nombre": "Levexport",
+      "razonSocial": null,
+      "tipo": "productor-exportador",
+      "ciudad": "Machala",
+      "provincia": "El Oro",
+      "descripcion": "Declara 2.400 hectáreas de banano y 100.000 cajas por semana. Comercializa banano premium, orgánico, rojo y mini bajo varias marcas.",
+      "productos": [
+        "Banano Cavendish",
+        "Banano orgánico",
+        "Banano rojo",
+        "Banano mini"
+      ],
+      "certificaciones": [
+        "GLOBALG.A.P.",
+        "Orgánico UE",
+        "USDA-NOP"
+      ],
+      "email": "info@levexport.ec",
+      "telefono": "+593 97 949 9755",
+      "web": "https://levexport.ec",
+      "fuente": "https://levexport.ec/en/contacts/"
+    },
+    {
+      "nombre": "Fruttiva",
+      "razonSocial": null,
+      "tipo": "exportador",
+      "ciudad": null,
+      "provincia": "Guayas",
+      "descripcion": "Exportadora de banano Cavendish Clase 1 que trabaja con fincas de Guayas y Los Ríos. Declara embarques a Europa, Estados Unidos y el Cono Sur.",
+      "productos": [
+        "Banano Cavendish Clase 1"
+      ],
+      "certificaciones": [],
+      "email": "info@fruttiva.net",
+      "telefono": null,
+      "web": "https://fruttiva.net",
+      "fuente": "https://fruttiva.net/"
+    },
+    {
+      "nombre": "ASOGUABO",
+      "razonSocial": "Asociación de Pequeños Productores Bananeros El Guabo",
+      "tipo": "cooperativa",
+      "ciudad": "El Guabo",
+      "provincia": "El Oro",
+      "descripcion": "Asociación de pequeños productores creada en 1997. Exporta banano orgánico y de comercio justo, con una media de 27.000 cajas semanales.",
+      "productos": [
+        "Banano orgánico",
+        "Banano de comercio justo"
+      ],
+      "certificaciones": [
+        "Fairtrade International",
+        "Orgánico",
+        "GLOBALG.A.P.",
+        "BASC"
+      ],
+      "email": null,
+      "telefono": "+593 7 295 0100",
+      "web": "https://asoguabo.com.ec",
+      "fuente": "https://asoguabo.com.ec/en/contact-english/"
+    },
+    {
+      "nombre": "Expotrading",
+      "razonSocial": null,
+      "tipo": "exportador",
+      "ciudad": "Yaguachi",
+      "provincia": "Guayas",
+      "descripcion": "Exportadora de banano, plátano y mango desde Yaguachi.",
+      "productos": [
+        "Banano",
+        "Plátano",
+        "Mango"
+      ],
+      "certificaciones": [],
+      "email": "ventas@expotradingsa.com",
+      "telefono": "+593 99 329 5340",
+      "web": "https://expotradingsa.com",
+      "fuente": "https://expotradingsa.com/"
+    }
+  ]
+}

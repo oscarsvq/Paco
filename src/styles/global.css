@@ -1,0 +1,81 @@
+@import 'tailwindcss';
+@import '@fontsource-variable/archivo/wdth.css';
+
+@theme {
+  --color-sol: #ffd400;
+  --color-sol-hover: #ffe04d;
+  --color-tinta: #0b1f4b;
+  --color-oceano: #1a4fb4;
+  --color-oceano-hover: #143f92;
+  --color-bandera: #d3222f;
+  --color-niebla: #edf2fa;
+  --color-linea: #c9d4e8;
+  --color-gris: #4b5a7a;
+
+  --font-sans: 'Archivo Variable', 'Segoe UI', system-ui, sans-serif;
+
+  --text-titular: clamp(2.5rem, 1.55rem + 4.1vw, 5rem);
+  --text-seccion: clamp(1.8rem, 1.4rem + 1.8vw, 3rem);
+  --text-bloque: clamp(1.3rem, 1.18rem + 0.55vw, 1.65rem);
+
+  --radius-pieza: 6px;
+}
+
+/* Transición nativa entre páginas: la foto del producto viaja del catálogo a su ficha. Sin JavaScript. */
+@view-transition {
+  navigation: auto;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 5.5rem;
+    -webkit-text-size-adjust: 100%;
+  }
+  body {
+    @apply bg-white font-sans text-tinta antialiased;
+    font-size: 1.0625rem;
+    line-height: 1.6;
+  }
+  h1, h2, h3 { text-wrap: balance; }
+  p { text-wrap: pretty; }
+  ::selection { background: var(--color-sol); color: var(--color-tinta); }
+  :focus-visible {
+    outline: 3px solid var(--color-oceano);
+    outline-offset: 3px;
+    border-radius: 2px;
+  }
+  .sobre-oscuro :focus-visible { outline-color: var(--color-sol); }
+  .sobre-sol :focus-visible { outline-color: var(--color-tinta); }
+
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    *, *::before, *::after { transition-duration: 0.01ms !important; }
+    ::view-transition-group(*), ::view-transition-old(*), ::view-transition-new(*) { animation: none !important; }
+  }
+}
+
+@utility wrap {
+  @apply mx-auto w-full max-w-[1280px] px-4 sm:px-8 lg:px-12;
+}
+@utility boton {
+  @apply inline-flex min-h-12 items-center justify-center gap-2.5 rounded-pieza px-5 py-3 font-semibold leading-tight transition-colors duration-150;
+}
+@utility campo {
+  @apply min-h-12 w-full rounded-pieza border border-gris bg-white px-4 py-2.5 text-tinta placeholder:text-gris;
+}
+
+@layer components {
+  .titular { font-size: var(--text-titular); font-weight: 800; font-stretch: 112%; line-height: 0.98; letter-spacing: -0.025em; }
+  .seccion-titulo { font-size: var(--text-seccion); font-weight: 760; font-stretch: 110%; line-height: 1.05; letter-spacing: -0.02em; }
+  .bloque-titulo { font-size: var(--text-bloque); font-weight: 700; font-stretch: 106%; line-height: 1.18; letter-spacing: -0.01em; }
+  .seccion { @apply py-14 sm:py-20 lg:py-24; }
+  .boton-tinta { @apply boton bg-tinta text-white hover:bg-oceano; }
+  .boton-oceano { @apply boton bg-oceano text-white hover:bg-oceano-hover; }
+  .boton-sol { @apply boton bg-sol text-tinta hover:bg-sol-hover; }
+  .boton-borde { @apply boton border border-gris text-tinta hover:border-oceano hover:text-oceano; }
+  .enlace { @apply font-semibold text-oceano underline decoration-1 underline-offset-4 hover:decoration-2; }
+  .lista { list-style: disc; padding-left: 1.2rem; }
+  .lista li + li { margin-top: 0.5rem; }
+  .lista li::marker { color: var(--color-oceano); }
+}

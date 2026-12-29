@@ -1,0 +1,61 @@
+---
+import Cabecera from '@/components/Cabecera.astro';
+import { guia } from '@/data/guia';
+import { site } from '@/data/site';
+import Base from '@/layouts/Base.astro';
+
+const tel = (t: string): string => `tel:${t.replaceAll(' ', '')}`;
+---
+
+<Base title="Contacto" description="Consulados del Ecuador en España y organismos de apoyo al comercio exterior, con dirección, teléfono y correo.">
+  <Cabecera titulo="Contacto" intro="Para comprar, escribe directamente al productor desde la ficha de cada producto. Para trámites y orientación, estos son los organismos oficiales." />
+  <section class="seccion">
+    <div class="wrap grid gap-x-16 gap-y-16 lg:grid-cols-2">
+      <div>
+        <h2 class="seccion-titulo">Consulados en España</h2>
+        <ul class="mt-6 divide-y divide-linea">
+          {
+            guia.consulados.map(({ ciudad, nombre, direccion, telefono, email }) => (
+              <li class="py-6">
+                <h3 class="bloque-titulo">{ciudad}</h3>
+                <p class="mt-1">{nombre}</p>
+                <address class="not-italic">{direccion}</address>
+                <p class="mt-1 flex flex-wrap gap-x-6">
+                  {telefono && <a href={tel(telefono)} class="enlace inline-flex min-h-11 items-center">{telefono}</a>}
+                  {email && <a href={`mailto:${email}`} class="enlace inline-flex min-h-11 items-center break-all">{email}</a>}
+                </p>
+              </li>
+            ))
+          }
+        </ul>
+      </div>
+      <div>
+        <h2 class="seccion-titulo">Organismos de comercio</h2>
+        <ul class="mt-6 divide-y divide-linea">
+          {
+            guia.organismos.map(({ nombre, funcion, telefono, email, web }) => (
+              <li class="py-6">
+                <h3 class="bloque-titulo">{nombre}</h3>
+                <p class="mt-1">{funcion}</p>
+                <p class="mt-1 flex flex-wrap gap-x-6">
+                  {telefono && <a href={tel(telefono)} class="enlace inline-flex min-h-11 items-center">{telefono}</a>}
+                  {email && <a href={`mailto:${email}`} class="enlace inline-flex min-h-11 items-center break-all">{email}</a>}
+                  <a href={web} rel="noopener external" class="enlace inline-flex min-h-11 items-center">Web<span class="sr-only"> de {nombre}</span></a>
+                </p>
+              </li>
+            ))
+          }
+        </ul>
+      </div>
+      {
+        site.correoDirectorio && (
+          <div class="lg:col-span-2">
+            <h2 class="seccion-titulo">¿Exportas desde Ecuador?</h2>
+            <p class="mt-4 max-w-xl">Envía tus datos para aparecer en el directorio o para corregir tu ficha.</p>
+            <a href={`mailto:${site.correoDirectorio}?subject=${encodeURIComponent('Alta en el directorio')}`} class="boton-oceano mt-5">Pedir el alta</a>
+          </div>
+        )
+      }
+    </div>
+  </section>
+</Base>

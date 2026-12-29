@@ -1,0 +1,103 @@
+---
+import Cabecera from '@/components/Cabecera.astro';
+import CopiarCorreo from '@/components/CopiarCorreo.astro';
+import FichaProductor from '@/components/FichaProductor.astro';
+import { obtenerDirectorio, obtenerProductos, TIPOS } from '@/data/catalogo';
+import { normalizar } from '@/data/texto';
+import Base from '@/layouts/Base.astro';
+
+const productos = await obtenerProductos();
+const directorio = await obtenerDirectorio();
+const indexar = ({ productor: p, productos: ps }: (typeof directorio)[number]): string =>
+  normalizar([p.nombre, p.razonSocial, p.ciudad, p.provincia, TIPOS[p.tipo], ...p.productos, ...p.certificaciones, ...ps.map((x) => x.nombre)].filter(Boolean).join(' '));
+---
+
+<Base title="Productores y exportadores" description={`Directorio de ${directorio.length} productores, exportadores y asociaciones del Ecuador, con buscador por producto, empresa y provincia.`}>
+  <Cabecera titulo="Productores y exportadores">
+    <form class="mt-8 grid max-w-3xl gap-4 sm:grid-cols-[1fr_16rem]" role="search" data-filtro hidden>
+      <div>
+        <label for="q" class="mb-2 block font-semibold">Empresa, provincia o certificación</label>
+        <input id="q" name="q" type="search" autocomplete="off" class="campo border-tinta" />
+      </div>
+      <div>
+        <label for="producto" class="mb-2 block font-semibold">Producto</label>
+        <select id="producto" name="producto" class="campo border-tinta">
+          <option value="">Todos</option>
+          {productos.map(({ id, data }) => <option value={id}>{data.nombreCorto}</option>)}
+        </select>
+      </div>
+    </form>
+  </Cabecera>
+  <section class="pt-8 pb-16 lg:pb-24">
+    <div class="wrap">
+      <p class="font-semibold" role="status" data-recuento>{directorio.length} contactos</p>
+      <ul class="divide-y divide-linea">
+        {
+          directorio.map((ficha) => (
+            <li data-texto={indexar(ficha)} data-productos={ficha.productos.map((p) => p.id).join(' ')}>
+              <FichaProductor productor={ficha.productor} asunto={ficha.productos[0]!.nombre} nivel="h2">
+                <p class="mt-3 flex flex-wrap gap-x-4">
+                  {ficha.productos.map((p) => <a href={`/productos/${p.id}`} class="enlace inline-flex min-h-8 items-center">{p.nombre}</a>)}
+                </p>
+              </FichaProductor>
+            </li>
+          ))
+        }
+      </ul>
+      <div class="py-10" data-vacio hidden>
+        <p class="bloque-titulo">Ningún contacto coincide con esa búsqueda</p>
+        <p class="mt-2">Prueba con un producto, por ejemplo «cacao», o con una provincia, como «Manabí».</p>
+        <button type="button" class="boton-oceano mt-5" data-limpiar>Ver todos los contactos</button>
+      </div>
+    </div>
+  </section>
+  <CopiarCorreo />
+</Base>
+
+<script>
+  import { normalizar } from '@/data/texto';
+
+  const formulario = document.querySelector<HTMLFormElement>('[data-filtro]')!;
+  const texto = formulario.querySelector<HTMLInputElement>('#q')!;
+  const producto = formulario.querySelector<HTMLSelectElement>('#producto')!;
+  const fichas = [...document.querySelectorAll<HTMLElement>('[data-texto]')];
+  const recuento = document.querySelector<HTMLElement>('[data-recuento]')!;
+  const vacio = document.querySelector<HTMLElement>('[data-vacio]')!;
+
+  const filtrar = (): void => {
+    const palabras = normalizar(texto.value).split(/\s+/).filter(Boolean);
+    let visibles = 0;
+    for (const ficha of fichas) {
+      const coincide =
+        palabras.every((p) => ficha.dataset.texto!.includes(p)) &&
+        (!producto.value || ficha.dataset.productos!.split(' ').includes(producto.value));
+      ficha.hidden = !coincide;
+      if (coincide) visibles++;
+    }
+    recuento.textContent = visibles === 1 ? '1 contacto' : `${visibles} contactos`;
+    vacio.hidden = visibles > 0;
+
+    const parametros = new URLSearchParams();
+    if (texto.value.trim()) parametros.set('q', texto.value.trim());
+    if (producto.value) parametros.set('producto', producto.value);
+    history.replaceState(null, '', parametros.size ? `?${parametros}` : location.pathname);
+  };
+
+  const iniciales = new URLSearchParams(location.search);
+  texto.value = iniciales.get('q') ?? '';
+  producto.value = iniciales.get('producto') ?? '';
+  if (producto.selectedIndex < 0) producto.value = '';
+  formulario.hidden = false;
+  filtrar();
+
+  formulario.addEventListener('input', filtrar);
+  formulario.addEventListener('submit', (e) => {
+    e.preventDefault();
+    filtrar();
+  });
+  document.querySelector('[data-limpiar]')!.addEventListener('click', () => {
+    formulario.reset();
+    filtrar();
+    texto.focus();
+  });
+</script>

@@ -1,0 +1,386 @@
+{
+  "pasos": [
+    {
+      "titulo": "Obtener el número EORI",
+      "texto": "Para despachar mercancía de un país tercero, la empresa necesita un número EORI. En España se solicita por vía electrónica en la sede de la Agencia Tributaria, sin coste. Es válido en toda la UE y conviene tenerlo antes del primer pedido, junto con el certificado electrónico de la empresa.",
+      "fuentes": [
+        {
+          "titulo": "AEAT: registro de operadores económicos (EORI)",
+          "url": "https://sede.agenciatributaria.gob.es/Sede/censos-nif-domicilio-fiscal/quien-debe-estar-censado/registro-identificacion-operadores-economicos/registro-eori.html"
+        }
+      ]
+    },
+    {
+      "titulo": "Clasificar el producto y calcular el arancel",
+      "texto": "Fija la partida arancelaria del producto y consulta en Access2Markets el arancel y los requisitos. Ecuador comercia con la UE bajo el Acuerdo Comercial UE-Colombia-Perú-Ecuador, en vigor para Ecuador desde el 1 de enero de 2017: muchos productos entran con derecho reducido o nulo, si se acredita el origen. Revisa también el arancel en TARIC.",
+      "fuentes": [
+        {
+          "titulo": "Access2Markets: Acuerdo comercial UE-Colombia-Perú-Ecuador",
+          "url": "https://trade.ec.europa.eu/access-to-markets/es/content/acuerdo-comercial-ue-colombia-peru-ecuador"
+        },
+        {
+          "titulo": "Comisión Europea: consulta TARIC",
+          "url": "https://ec.europa.eu/taxation_customs/dds2/taric/taric_consultation.jsp"
+        }
+      ]
+    },
+    {
+      "titulo": "Exigir la prueba de origen",
+      "texto": "El arancel preferente solo se aplica si la mercancía cumple las reglas de origen del Acuerdo. Se acredita con un certificado de circulación EUR.1 o con una declaración de origen del exportador en la factura. Por encima de 6.000 euros, esa declaración solo puede hacerla un exportador autorizado. Pide el documento al proveedor antes del embarque.",
+      "fuentes": [
+        {
+          "titulo": "Access2Markets: Acuerdo comercial UE-Colombia-Perú-Ecuador",
+          "url": "https://trade.ec.europa.eu/access-to-markets/es/content/acuerdo-comercial-ue-colombia-peru-ecuador"
+        }
+      ]
+    },
+    {
+      "titulo": "Exigir los certificados y las autorizaciones en origen",
+      "texto": "Agrocalidad emite en Ecuador el certificado fitosanitario, obligatorio para casi todos los vegetales frescos y la flor cortada. El banano y la piña están exentos. El pescado y los productos animales deben proceder de establecimientos autorizados por la UE. Comprueba también si tu empresa debe inscribirse en un registro de importadores en España.",
+      "fuentes": [
+        {
+          "titulo": "Agrocalidad",
+          "url": "https://www.agrocalidad.gob.ec/"
+        },
+        {
+          "titulo": "Access2Markets: ¿debe el alimento proceder de un establecimiento autorizado por la UE?",
+          "url": "https://trade.ec.europa.eu/access-to-markets/en/faqs/does-food-exported-eu-have-come-eu-authorised-establishment"
+        },
+        {
+          "titulo": "MAPA: importación de vegetales y productos vegetales",
+          "url": "https://www.mapa.gob.es/es/agricultura/temas/comercio-exterior-vegetal/importaciongeneral"
+        },
+        {
+          "titulo": "Comisión Europea: normas fitosanitarias y frutas exentas de certificado",
+          "url": "https://food.ec.europa.eu/plants/plant-health-and-biosecurity/plant-health-rules_en"
+        }
+      ]
+    },
+    {
+      "titulo": "Notificar el envío y pasar el control en frontera",
+      "texto": "Antes de la llegada, el importador anuncia la partida en TRACES mediante el documento sanitario común de entrada (CHED) y, en vegetales, tramita la inspección en la aplicación CEXVEG del MAPA. La partida se presenta en un puesto de control fronterizo, donde se hacen los controles documentales, de identidad y físicos.",
+      "fuentes": [
+        {
+          "titulo": "MAPA: puestos de control en frontera",
+          "url": "https://www.mapa.gob.es/es/agricultura/temas/comercio-exterior-vegetal/puntosdecontrolenfrontera"
+        },
+        {
+          "titulo": "MAPA: importación de vegetales y productos vegetales",
+          "url": "https://www.mapa.gob.es/es/agricultura/temas/comercio-exterior-vegetal/importaciongeneral"
+        },
+        {
+          "titulo": "Reglamento (UE) 2017/625, controles oficiales",
+          "url": "https://eur-lex.europa.eu/eli/reg/2017/625/oj"
+        },
+        {
+          "titulo": "Comisión Europea: tipos de CHED en TRACES",
+          "url": "https://food.ec.europa.eu/animals/traces/certificates-documents-and-features_en"
+        }
+      ]
+    },
+    {
+      "titulo": "Despachar la mercancía y liquidar IVA",
+      "texto": "Con el control favorable se presenta la declaración de importación en aduana, normalmente a través de un agente de aduanas. Se liquidan el derecho de arancel que corresponda y el IVA de importación, según la Directiva del IVA y la normativa española. Si el producto entra dentro del ámbito del EUDR, la declaración de diligencia debida debe estar presentada antes.",
+      "fuentes": [
+        {
+          "titulo": "Reglamento (UE) 952/2013, Código Aduanero de la Unión",
+          "url": "https://eur-lex.europa.eu/eli/reg/2013/952/oj"
+        },
+        {
+          "titulo": "Directiva 2006/112/CE del IVA",
+          "url": "https://eur-lex.europa.eu/eli/dir/2006/112/oj"
+        },
+        {
+          "titulo": "Access2Markets: el EUDR se aplica desde el 30 de diciembre de 2026",
+          "url": "https://trade.ec.europa.eu/access-to-markets/en/news/eudr-regulation-takes-effect-30-december-2026"
+        }
+      ]
+    }
+  ],
+  "porCategoria": [
+    {
+      "categoria": "Fruta y hortaliza fresca",
+      "controles": [
+        "Certificado fitosanitario de Agrocalidad y control en frontera con CHED-PP en TRACES. El banano y la piña están exentos del certificado.",
+        "Cumplimiento de los límites máximos de residuos de plaguicidas y de contaminantes del alimento.",
+        "Normas de comercialización de frutas y hortalizas frescas, con control de calidad comercial.",
+        "Inscripción del importador en el registro del MAPA antes del primer envío."
+      ],
+      "fuentes": [
+        {
+          "titulo": "MAPA: importación de vegetales y productos vegetales",
+          "url": "https://www.mapa.gob.es/es/agricultura/temas/comercio-exterior-vegetal/importaciongeneral"
+        },
+        {
+          "titulo": "Reglamento (UE) 2016/2031, medidas de protección contra plagas de vegetales",
+          "url": "https://eur-lex.europa.eu/eli/reg/2016/2031/oj"
+        },
+        {
+          "titulo": "Reglamento (CE) 396/2005, límites de residuos de plaguicidas",
+          "url": "https://eur-lex.europa.eu/eli/reg/2005/396/oj"
+        },
+        {
+          "titulo": "Reglamento Delegado (UE) 2023/2429, normas de comercialización de frutas y hortalizas",
+          "url": "https://eur-lex.europa.eu/eli/reg_del/2023/2429/oj"
+        },
+        {
+          "titulo": "Comisión Europea: normas fitosanitarias y frutas exentas de certificado",
+          "url": "https://food.ec.europa.eu/plants/plant-health-and-biosecurity/plant-health-rules_en"
+        }
+      ]
+    },
+    {
+      "categoria": "Flor cortada",
+      "controles": [
+        "Certificado fitosanitario de Agrocalidad que acredite que el envío está libre de plagas de cuarentena.",
+        "Inspección fitosanitaria en el puesto de control fronterizo, con CHED-PP.",
+        "Requisitos de la lista de plagas reglamentadas del Reglamento 2019/2072."
+      ],
+      "fuentes": [
+        {
+          "titulo": "Reglamento (UE) 2016/2031, medidas de protección contra plagas de vegetales",
+          "url": "https://eur-lex.europa.eu/eli/reg/2016/2031/oj"
+        },
+        {
+          "titulo": "Reglamento de Ejecución (UE) 2019/2072, requisitos fitosanitarios",
+          "url": "https://eur-lex.europa.eu/eli/reg_impl/2019/2072/oj"
+        },
+        {
+          "titulo": "MAPA: puestos de control en frontera",
+          "url": "https://www.mapa.gob.es/es/agricultura/temas/comercio-exterior-vegetal/puntosdecontrolenfrontera"
+        }
+      ]
+    },
+    {
+      "categoria": "Pescado y camarón",
+      "controles": [
+        "El producto debe proceder de un establecimiento y un país autorizados para exportar a la UE.",
+        "Certificado sanitario oficial y CHED-P en TRACES, con control veterinario en frontera.",
+        "Certificado de captura para pescado de captura marina, conforme al Reglamento sobre pesca ilegal.",
+        "Cumplimiento de la normativa de higiene y de los límites de contaminantes y residuos."
+      ],
+      "fuentes": [
+        {
+          "titulo": "Access2Markets: aprobación para exportar pescado a la UE",
+          "url": "https://trade.ec.europa.eu/access-to-markets/en/faqs/how-can-i-get-approval-export-fish-eu"
+        },
+        {
+          "titulo": "Reglamento (CE) 1005/2008, pesca ilegal (certificado de capturas)",
+          "url": "https://eur-lex.europa.eu/eli/reg/2008/1005/oj"
+        },
+        {
+          "titulo": "Reglamento (CE) 853/2004, higiene de productos de origen animal",
+          "url": "https://eur-lex.europa.eu/eli/reg/2004/853/oj"
+        },
+        {
+          "titulo": "Reglamento de Ejecución (UE) 2021/405, terceros países autorizados para productos de origen animal",
+          "url": "https://eur-lex.europa.eu/eli/reg_impl/2021/405/oj"
+        },
+        {
+          "titulo": "Reglamento (UE) 2017/625, controles oficiales",
+          "url": "https://eur-lex.europa.eu/eli/reg/2017/625/oj"
+        }
+      ]
+    },
+    {
+      "categoria": "Cacao y café",
+      "controles": [
+        "Reglamento de deforestación (EUDR): declaración de diligencia debida con geolocalización de las parcelas, desde el 30 de diciembre de 2026 para empresas grandes y medianas y desde el 30 de junio de 2027 para microempresas y pequeñas.",
+        "Control fitosanitario cuando la presentación del grano lo exija. Consúltalo antes del embarque.",
+        "Límites de contaminantes, entre ellos cadmio en cacao y derivados, y de residuos de plaguicidas.",
+        "Etiquetado conforme a la normativa de información alimentaria."
+      ],
+      "fuentes": [
+        {
+          "titulo": "Access2Markets: el EUDR se aplica desde el 30 de diciembre de 2026",
+          "url": "https://trade.ec.europa.eu/access-to-markets/en/news/eudr-regulation-takes-effect-30-december-2026"
+        },
+        {
+          "titulo": "Reglamento (UE) 2025/2650 (fechas de aplicación del EUDR)",
+          "url": "https://eur-lex.europa.eu/eli/reg/2025/2650/oj/eng"
+        },
+        {
+          "titulo": "Reglamento (UE) 2023/1115 (EUDR)",
+          "url": "https://eur-lex.europa.eu/eli/reg/2023/1115/oj"
+        },
+        {
+          "titulo": "Reglamento (UE) 2023/915, contaminantes en alimentos",
+          "url": "https://eur-lex.europa.eu/eli/reg/2023/915/oj"
+        },
+        {
+          "titulo": "Reglamento (CE) 396/2005, límites de residuos de plaguicidas",
+          "url": "https://eur-lex.europa.eu/eli/reg/2005/396/oj"
+        }
+      ]
+    },
+    {
+      "categoria": "Conservas y congelados",
+      "controles": [
+        "Establecimiento con registro sanitario y autorizado para exportar a la UE cuando el producto sea de origen animal.",
+        "Las conservas de pescado pasan control veterinario con CHED-P. En vegetales procesados, comprueba si la presentación está sujeta a control.",
+        "Cumplimiento de la normativa de higiene alimentaria y de contaminantes.",
+        "Etiquetado en español conforme al Reglamento 1169/2011."
+      ],
+      "fuentes": [
+        {
+          "titulo": "Reglamento (CE) 852/2004, higiene de los productos alimenticios",
+          "url": "https://eur-lex.europa.eu/eli/reg/2004/852/oj"
+        },
+        {
+          "titulo": "Reglamento (CE) 853/2004, higiene de productos de origen animal",
+          "url": "https://eur-lex.europa.eu/eli/reg/2004/853/oj"
+        },
+        {
+          "titulo": "Reglamento (UE) 1169/2011, información alimentaria",
+          "url": "https://eur-lex.europa.eu/eli/reg/2011/1169/oj"
+        },
+        {
+          "titulo": "Reglamento (UE) 2023/915, contaminantes en alimentos",
+          "url": "https://eur-lex.europa.eu/eli/reg/2023/915/oj"
+        },
+        {
+          "titulo": "MAPA: puestos de control en frontera",
+          "url": "https://www.mapa.gob.es/es/agricultura/temas/comercio-exterior-vegetal/puntosdecontrolenfrontera"
+        }
+      ]
+    },
+    {
+      "categoria": "Minerales",
+      "controles": [
+        "Clasificación arancelaria y comprobación del arancel y de la prueba de origen en Access2Markets.",
+        "Estaño, tantalio, wolframio y oro: obligaciones de diligencia debida en la cadena de suministro del Reglamento 2017/821.",
+        "Obligaciones REACH si el mineral se comercializa como sustancia o mezcla.",
+        "Despacho aduanero con declaración de importación y, si procede, prueba de origen para el arancel preferente."
+      ],
+      "fuentes": [
+        {
+          "titulo": "Reglamento (UE) 2017/821, minerales de zonas de conflicto",
+          "url": "https://eur-lex.europa.eu/eli/reg/2017/821/oj"
+        },
+        {
+          "titulo": "Reglamento (CE) 1907/2006 (REACH)",
+          "url": "https://eur-lex.europa.eu/eli/reg/2006/1907/oj"
+        },
+        {
+          "titulo": "Access2Markets",
+          "url": "https://trade.ec.europa.eu/access-to-markets/es/content/acuerdo-comercial-ue-colombia-peru-ecuador"
+        }
+      ]
+    },
+    {
+      "categoria": "Artesanía",
+      "controles": [
+        "Si lleva madera, está dentro del EUDR a partir del 30 de diciembre de 2026 y necesita declaración de diligencia debida; la paja, el bambú y el ratán quedan fuera del ámbito.",
+        "Especies protegidas (CITES): algunos materiales de origen natural exigen permiso.",
+        "Productos de consumo: cumplimiento de la normativa de seguridad general de productos.",
+        "Material vegetal sin tratar puede requerir certificado fitosanitario."
+      ],
+      "fuentes": [
+        {
+          "titulo": "Access2Markets: el EUDR se aplica desde el 30 de diciembre de 2026",
+          "url": "https://trade.ec.europa.eu/access-to-markets/en/news/eudr-regulation-takes-effect-30-december-2026"
+        },
+        {
+          "titulo": "Reglamento (CE) 338/97, comercio de especies de fauna y flora silvestres (CITES)",
+          "url": "https://eur-lex.europa.eu/eli/reg/1997/338/oj"
+        },
+        {
+          "titulo": "Reglamento (UE) 2016/2031, medidas de protección contra plagas de vegetales",
+          "url": "https://eur-lex.europa.eu/eli/reg/2016/2031/oj"
+        }
+      ]
+    }
+  ],
+  "organismos": [
+    {
+      "nombre": "PRO ECUADOR (sede en Quito)",
+      "funcion": "Instituto de promoción de exportaciones e inversiones del Ecuador. Orienta a los importadores y mantiene directorios de exportadores.",
+      "email": "contactoproecuador@economicoproductivo.gob.ec",
+      "telefono": "+593 2 394 8760",
+      "web": "https://www.proecuador.gob.ec/",
+      "fuente": "https://www.proecuador.gob.ec/contactos-2/"
+    },
+    {
+      "nombre": "PRO ECUADOR, Oficina Comercial en Madrid",
+      "funcion": "Oficina comercial en España del instituto de promoción de exportaciones del Ecuador, en Calle General Oraá 64, Local Comercial 1, 28006 Madrid.",
+      "email": "ocemadrid@produccion.gob.ec",
+      "telefono": "+34 914 203 417",
+      "web": "https://www.proecuador.gob.ec/",
+      "fuente": "https://www.proecuador.gob.ec/contactos-2/"
+    },
+    {
+      "nombre": "Agrocalidad",
+      "funcion": "Agencia de regulación y control fito y zoosanitario del Ecuador. Emite los certificados fitosanitarios y zoosanitarios de exportación.",
+      "email": null,
+      "telefono": "1800 247 600",
+      "web": "https://www.agrocalidad.gob.ec/",
+      "fuente": "https://www.agrocalidad.gob.ec/"
+    },
+    {
+      "nombre": "Federación Ecuatoriana de Exportadores (Fedexpor)",
+      "funcion": "Gremio privado de exportadores ecuatorianos, con sede en Quito y oficinas en Guayaquil, Cuenca y Manta.",
+      "email": null,
+      "telefono": "+593 2 373 1130",
+      "web": "https://www.fedexpor.com/",
+      "fuente": "https://www.fedexpor.com/"
+    },
+    {
+      "nombre": "Cámara Oficial Española de Comercio e Industria en Ecuador (Camespa)",
+      "funcion": "Cámara de comercio española en Quito. Asesora a empresas españolas en comercio exterior y aduanas.",
+      "email": "camespa@camespa.org.ec",
+      "telefono": "+593 2 244 6984",
+      "web": "https://camespa.org.ec/",
+      "fuente": "https://camespa.org.ec/"
+    },
+    {
+      "nombre": "Oficina Económica y Comercial de España en Quito (ICEX)",
+      "funcion": "Oficina comercial de la Embajada de España en Ecuador, dependiente del Ministerio de Economía, Comercio y Empresa, que apoya a las empresas españolas.",
+      "email": "quito@comercio.mineco.es",
+      "telefono": "+593 2 254 4716",
+      "web": "https://www.icex.es/es/quienes-somos/donde-estamos/red-exterior-de-comercio/ec/contacto/nuestras-oficinas/quito.html",
+      "fuente": "https://comercio.gob.es/Red_Oficinas_Economicas/Red_Exterior/Paginas/index.aspx"
+    }
+  ],
+  "consulados": [
+    {
+      "ciudad": "Madrid",
+      "nombre": "Consulado General del Ecuador en Madrid",
+      "direccion": "Calle Alenza, 1, 28003 Madrid",
+      "telefono": "+34 913 430 250",
+      "email": "cecumadrid@cancilleria.gob.ec",
+      "fuente": "https://www.cancilleria.gob.ec/map_maps/espana/"
+    },
+    {
+      "ciudad": "Barcelona",
+      "nombre": "Consulado General del Ecuador en Barcelona",
+      "direccion": "Calle Nápoles, 187, 08013 Barcelona",
+      "telefono": "+34 932 642 490",
+      "email": "cecubar@cancilleria.gob.ec",
+      "fuente": "https://www.cancilleria.gob.ec/map_maps/espana/"
+    },
+    {
+      "ciudad": "Valencia",
+      "nombre": "Consulado del Ecuador en Valencia",
+      "direccion": "Avenida del Marqués de Sotelo, 3, piso 5, puerta 10, 46002 Valencia",
+      "telefono": "+34 963 427 509",
+      "email": "cecuvalencia@cancilleria.gob.ec",
+      "fuente": "https://www.cancilleria.gob.ec/map_maps/espana/"
+    },
+    {
+      "ciudad": "Murcia",
+      "nombre": "Consulado del Ecuador en Murcia",
+      "direccion": "Calle San Diego, 2, frente al Jardín de la Seda, 30009 Murcia",
+      "telefono": "+34 968 225 438",
+      "email": "cecumurcia@cancilleria.gob.ec",
+      "fuente": "https://www.cancilleria.gob.ec/map_maps/espana/"
+    },
+    {
+      "ciudad": "Málaga",
+      "nombre": "Consulado del Ecuador en Málaga",
+      "direccion": "Calle Huéscar 5 y Compositor Lehmberg Ruiz, Centro Comercial Galaxia, planta 2, local 10, 29007 Málaga",
+      "telefono": "+34 952 062 959",
+      "email": "cecumalaga@cancilleria.gob.ec",
+      "fuente": "https://www.cancilleria.gob.ec/map_maps/espana/"
+    }
+  ]
+}

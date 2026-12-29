@@ -1,0 +1,33 @@
+---
+import Marca from '@/components/Marca.astro';
+import { obtenerProductos } from '@/data/catalogo';
+import { nav, site } from '@/data/site';
+
+const productos = await obtenerProductos();
+---
+
+<footer class="sobre-oscuro bg-tinta text-white">
+  <div class="wrap grid gap-10 py-14 md:grid-cols-12">
+    <div class="md:col-span-5">
+      <Marca />
+      <p class="mt-5 max-w-sm text-white/80">
+        Contactos comprobados en su fuente pública el {site.comprobado}. La inclusión en el directorio no supone aval ni garantía comercial.
+      </p>
+      {site.aviso && <p class="mt-3 max-w-sm text-white/80">{site.aviso}</p>}
+    </div>
+    <nav aria-label="Productos" class="md:col-span-4">
+      <h2 class="font-bold">Productos</h2>
+      <ul class="mt-2 grid grid-cols-2 gap-x-6">
+        {productos.map(({ id, data }) => <li><a href={`/productos/${id}`} class="inline-flex min-h-10 items-center text-white/85 underline-offset-4 hover:text-sol hover:underline">{data.nombreCorto}</a></li>)}
+      </ul>
+    </nav>
+    <nav aria-label="Pie" class="md:col-span-3">
+      <h2 class="font-bold">La web</h2>
+      <ul class="mt-2">
+        {[...nav.slice(1), { href: '/aviso-legal', label: 'Aviso legal y privacidad' }, { href: '/creditos', label: 'Créditos de las fotos' }].map(({ href, label }) => (
+          <li><a href={href} class="inline-flex min-h-10 items-center text-white/85 underline-offset-4 hover:text-sol hover:underline">{label}</a></li>
+        ))}
+      </ul>
+    </nav>
+  </div>
+</footer>

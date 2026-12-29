@@ -1,0 +1,265 @@
+{
+  "nombre": "Flores frescas cortadas",
+  "nombreCorto": "Flores",
+  "resumen": "Rosas de tallo largo, gypsophila y flores de verano cultivadas en los Andes ecuatorianos y enviadas por avión a Europa.",
+  "descripcion": [
+    "Ecuador cultiva flores cortadas en invernaderos de la Sierra norte y central, sobre todo en Cayambe, Tabacundo y Cotopaxi. La altitud y la luz del ecuador dan tallos largos y botones grandes. La rosa es la especie principal y representa el 76 % del valor exportado. Muchas fincas venden directamente al importador, sin intermediarios.",
+    "Junto a la rosa se exportan gypsophila y las llamadas flores de verano (ranúnculo, anémona, delphinium, dianthus y otras). En 2025 el sector vendió 1.045 millones de dólares, de los que 276 millones tuvieron como destino la Unión Europea. La flor sale por vía aérea desde Quito, en cajas refrigeradas."
+  ],
+  "zona": "sierra",
+  "altitud": {
+    "min": 2800,
+    "max": 3200
+  },
+  "provincias": [
+    "Pichincha",
+    "Cotopaxi",
+    "Imbabura"
+  ],
+  "variedades": [
+    "Rosa de tallo largo",
+    "Rosa spray",
+    "Rosa tinturada",
+    "Gypsophila",
+    "Flores de verano (ranúnculo, anémona, delphinium, dianthus)"
+  ],
+  "formatos": [
+    "Ramos (bunches) de 25 tallos",
+    "Cajas de cartón por tamaño (full, half, quarter)",
+    "Transporte aéreo refrigerado desde Quito"
+  ],
+  "temporada": "Todo el año, con picos de demanda en San Valentín y Día de la Madre",
+  "partidas": [
+    {
+      "codigo": "0603.11",
+      "descripcion": "Rosas, frescas, cortadas, para ramos o adornos"
+    },
+    {
+      "codigo": "0603.19",
+      "descripcion": "Las demás flores cortadas frescas (gypsophila y flores de verano)"
+    }
+  ],
+  "datos": [
+    {
+      "valor": "1.045 M$",
+      "etiqueta": "de flores exportadas en 2025",
+      "fuente": "https://www.swissinfo.ch/spa/ecuador-exhibe-su-producci%C3%B3n-de-flores-ante-2.500-visitantes-en-la-mayor-feria-del-pa%C3%ADs/92177138"
+    },
+    {
+      "valor": "76 %",
+      "etiqueta": "del valor exportado corresponde a rosas",
+      "fuente": "https://www.swissinfo.ch/spa/ecuador-exhibe-su-producci%C3%B3n-de-flores-ante-2.500-visitantes-en-la-mayor-feria-del-pa%C3%ADs/92177138"
+    },
+    {
+      "valor": "276 M$",
+      "etiqueta": "exportados a la Unión Europea en 2025",
+      "fuente": "https://www.expoflores.com/post/ecuador-busca-ampliar-sus-ventas-de-flores-en-europa-y-eurasia-mercados-que-sumaron-usd-232-millone"
+    }
+  ],
+  "requisitosUE": [
+    "Certificado fitosanitario de Agrocalidad",
+    "Inspección fitosanitaria en el punto de entrada de la UE",
+    "Certificado de origen para aplicar el arancel preferente del acuerdo comercial UE–Ecuador",
+    "Certificaciones como Flor Ecuador o Florverde: no son obligatorias, pero muchos compradores las piden"
+  ],
+  "productores": [
+    {
+      "nombre": "Expoflores",
+      "razonSocial": "Asociación Nacional de Productores y Exportadores de Flores del Ecuador",
+      "tipo": "gremio",
+      "ciudad": "Cumbayá (Quito)",
+      "provincia": "Pichincha",
+      "descripcion": "Gremio floricultor fundado en 1984. Representa a productores y exportadores y promueve la certificación Flor Ecuador. Su directorio de socios es público.",
+      "productos": [
+        "Directorio de fincas socias",
+        "Información sectorial"
+      ],
+      "certificaciones": [],
+      "email": "info@expoflores.ec",
+      "telefono": "+593 2 395 9530",
+      "web": "https://www.expoflores.com",
+      "fuente": "https://www.expoflores.com/contacto"
+    },
+    {
+      "nombre": "Josarflor",
+      "razonSocial": "Floricultura Josarflor S.A",
+      "tipo": "productor-exportador",
+      "ciudad": "Cayambe",
+      "provincia": "Pichincha",
+      "descripcion": "Finca de rosas en las faldas del volcán Cayambe, a 2.800 m. Dispone de 44 hectáreas de invernadero y produce y comercializa rosas desde 2003.",
+      "productos": [
+        "Rosas",
+        "Rosas tinturadas"
+      ],
+      "certificaciones": [
+        "Flor Ecuador",
+        "BASC",
+        "Carbono Neutralidad",
+        "Florverde Sustainable Flowers"
+      ],
+      "email": "sales@josarflor.com",
+      "telefono": "+593 2 212 7480",
+      "web": "https://josarflor.com",
+      "fuente": "https://josarflor.com/contact"
+    },
+    {
+      "nombre": "Azaya Gardens",
+      "razonSocial": "Azaya Gardens Cía. Ltda.",
+      "tipo": "productor-exportador",
+      "ciudad": "Tabacundo",
+      "provincia": "Pichincha",
+      "descripcion": "Empresa familiar con más de 20 años en el mercado. Tiene dos fincas de rosas: una en Tabacundo, a 2.950 m, y otra en Cayambe, a 3.200 m.",
+      "productos": [
+        "Rosas"
+      ],
+      "certificaciones": [],
+      "email": "sales@azayagardens.com",
+      "telefono": "+593 2 236 5090",
+      "web": "https://azayagardens.com",
+      "fuente": "https://azayagardens.com/contact"
+    },
+    {
+      "nombre": "Flodecol",
+      "razonSocial": "Flores de la Colina Flodecol S.A.",
+      "tipo": "productor-exportador",
+      "ciudad": "Otón",
+      "provincia": "Pichincha",
+      "descripcion": "Finca de 50 hectáreas en Otón, a 45 minutos de Quito, dedicada a la gypsophila. Declara más de 30 años de actividad y unos 800 trabajadores.",
+      "productos": [
+        "Gypsophila"
+      ],
+      "certificaciones": [
+        "Rainforest Alliance",
+        "Florverde Sustainable Flowers"
+      ],
+      "email": "sales@flodecol.com",
+      "telefono": null,
+      "web": "https://flodecol.com",
+      "fuente": "https://flodecol.com/"
+    },
+    {
+      "nombre": "Bellarosa",
+      "razonSocial": "Bellaro S.A.S.",
+      "tipo": "productor-exportador",
+      "ciudad": "Tabacundo",
+      "provincia": "Pichincha",
+      "descripcion": "Finca de rosas en Tabacundo que empezó con 5 hectáreas en 1996. Hoy concentra en un solo centro de poscosecha sus 72 hectáreas. Ofrece también rosas tinturadas.",
+      "productos": [
+        "Rosas",
+        "Rosas tinturadas"
+      ],
+      "certificaciones": [
+        "BASC"
+      ],
+      "email": "info@bellarosa.com",
+      "telefono": "+593 97 921 9765",
+      "web": "https://bellarosa.com",
+      "fuente": "https://bellarosa.com/contact"
+    },
+    {
+      "nombre": "Qualisa",
+      "razonSocial": "Quality Service Qualisa S.A.S.",
+      "tipo": "productor-exportador",
+      "ciudad": "Cayambe",
+      "provincia": "Pichincha",
+      "descripcion": "Finca de Cayambe fundada en 1992 por empresarios neerlandeses. Cultiva rosas y rosa spray, es Fairtrade desde 2015 y amplió su cultivo a 85 hectáreas en 2025.",
+      "productos": [
+        "Rosas",
+        "Rosa spray"
+      ],
+      "certificaciones": [
+        "Fairtrade"
+      ],
+      "email": "info@qualisa.com",
+      "telefono": null,
+      "web": "https://qualisa.com",
+      "fuente": "https://qualisa.com/contact"
+    },
+    {
+      "nombre": "Naranjo Roses",
+      "razonSocial": "Naranjo Roses Ecuador S.A.",
+      "tipo": "productor-exportador",
+      "ciudad": null,
+      "provincia": "Cotopaxi",
+      "descripcion": "Grupo de fincas en el sur de Cotopaxi que cultiva rosas por encima de los 3.000 m. Emplea a unas 560 personas y declara clientes en 61 países.",
+      "productos": [
+        "Rosas"
+      ],
+      "certificaciones": [],
+      "email": "marketing@naranjoroses.com",
+      "telefono": null,
+      "web": "https://naranjoroses.com",
+      "fuente": "https://naranjoroses.com/contact"
+    },
+    {
+      "nombre": "Agrocoex",
+      "razonSocial": "Agropromotora del Cotopaxi Agrocoex S.A.",
+      "tipo": "productor-exportador",
+      "ciudad": "Mulaló",
+      "provincia": "Cotopaxi",
+      "descripcion": "Cinco fincas con 75 hectáreas, entre Machachi y Tambo Mulaló. Cultiva más de 120 variedades de rosa y también ranúnculo, anémona, larkspur y dianthus.",
+      "productos": [
+        "Rosas",
+        "Ranúnculo",
+        "Anémona",
+        "Larkspur",
+        "Dianthus"
+      ],
+      "certificaciones": [],
+      "email": "sales@agrocoex.net",
+      "telefono": null,
+      "web": "https://agrocoex.com",
+      "fuente": "https://agrocoex.com/"
+    },
+    {
+      "nombre": "Floraroma",
+      "razonSocial": null,
+      "tipo": "productor-exportador",
+      "ciudad": "Cayambe",
+      "provincia": "Pichincha",
+      "descripcion": "Finca de rosas de exportación en Cayambe.",
+      "productos": [
+        "Rosas"
+      ],
+      "certificaciones": [],
+      "email": "sales@floraroma.com.ec",
+      "telefono": "+593 98 926 6059",
+      "web": "https://www.floraroma.com.ec",
+      "fuente": "https://www.floraroma.com.ec/contactos_es.php?lenguaje=en"
+    },
+    {
+      "nombre": "Sunrite Farms",
+      "razonSocial": null,
+      "tipo": "productor-exportador",
+      "ciudad": "Cayambe",
+      "provincia": "Pichincha",
+      "descripcion": "Finca de rosas de Cayambe.",
+      "productos": [
+        "Rosas"
+      ],
+      "certificaciones": [],
+      "email": "roses@srfcc.com",
+      "telefono": "+593 98 807 0098",
+      "web": "https://srfcc.com",
+      "fuente": "https://srfcc.com/contact-us/"
+    },
+    {
+      "nombre": "Luxus Blumen",
+      "razonSocial": null,
+      "tipo": "productor-exportador",
+      "ciudad": "Pedro Moncayo",
+      "provincia": "Pichincha",
+      "descripcion": "Cultiva rosas, rosa spray y alstroemeria en el cantón Pedro Moncayo.",
+      "productos": [
+        "Rosas",
+        "Rosa spray",
+        "Alstroemeria"
+      ],
+      "certificaciones": [],
+      "email": "sales@luxusblumen.com",
+      "telefono": "+593 98 763 2455",
+      "web": "https://luxusblumen.com",
+      "fuente": "https://luxusblumen.com/contact/"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+---
+import Buscador from '@/components/Buscador.astro';
+import Base from '@/layouts/Base.astro';
+---
+
+<Base title="Página no encontrada" description="La página solicitada no existe." noindex>
+  <section class="sobre-sol bg-sol">
+    <div class="wrap py-16 lg:py-28">
+      <h1 class="titular max-w-3xl">Esta página no existe</h1>
+      <p class="mt-5 max-w-xl text-[1.15rem]">Busca un producto o una empresa, o vuelve a la <a href="/productos" class="font-semibold underline underline-offset-4">lista de productos</a>.</p>
+      <div class="mt-8"><Buscador /></div>
+    </div>
+  </section>
+</Base>

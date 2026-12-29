@@ -1,0 +1,20 @@
+---
+import Migas from '@/components/Migas.astro';
+
+interface Props {
+  titulo: string;
+  intro?: string;
+  /** Nombre corto en la ruta, si no coincide con el titular. */
+  miga?: string;
+}
+const { titulo, intro, miga = titulo } = Astro.props;
+---
+
+<section class="sobre-sol bg-sol">
+  <div class="wrap pt-6 pb-12 lg:pt-10 lg:pb-16">
+    <Migas items={[{ label: miga }]} />
+    <h1 class="titular mt-6 max-w-4xl">{titulo}</h1>
+    {intro && <p class="mt-5 max-w-2xl text-[1.15rem] leading-relaxed">{intro}</p>}
+    <slot />
+  </div>
+</section>

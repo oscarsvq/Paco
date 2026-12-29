@@ -1,0 +1,13 @@
+---
+import Cabecera from '@/components/Cabecera.astro';
+import Mosaico from '@/components/Mosaico.astro';
+import { obtenerProductos } from '@/data/catalogo';
+import Base from '@/layouts/Base.astro';
+
+const n = (await obtenerProductos()).length;
+---
+
+<Base title="Productos de exportación" description={`Los ${n} productos ecuatorianos del directorio, cada uno con sus productores, correos y teléfonos.`}>
+  <Cabecera titulo="Productos" intro="Cada ficha reúne variedades, formatos, partida arancelaria y los contactos de quienes producen o exportan." />
+  <section class="pt-8 pb-16 lg:pt-12 lg:pb-24"><div class="wrap"><Mosaico /></div></section>
+</Base>

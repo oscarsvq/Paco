@@ -1,0 +1,186 @@
+{
+  "nombre": "Brócoli y hortalizas congeladas",
+  "nombreCorto": "Brócoli",
+  "resumen": "Brócoli, coliflor y romanesco congelados IQF de la Sierra norte y centro, en formato industrial y retail para importadores.",
+  "descripcion": [
+    "El brócoli es el principal vegetal de exportación de Ecuador y se vende sobre todo congelado. La producción se concentra en Cotopaxi y Pichincha, donde las plantas procesan el cultivo en pocas horas tras la cosecha y lo congelan por el método IQF (congelación individual rápida), que mantiene separados los floretes.",
+    "Las empresas procesadoras ofrecen también coliflor, romanesco, kale, espinaca y mezclas, en cortes y tamaños a medida. Se vende a granel (cajas y sacos de 5 a 500 kg) o en formato retail, con líneas convencionales, orgánicas y listas para consumir. El mercado de mayor volumen es Japón, además de Estados Unidos y Europa."
+  ],
+  "zona": "sierra",
+  "altitud": {
+    "min": 2400,
+    "max": 3100
+  },
+  "provincias": [
+    "Cotopaxi",
+    "Pichincha"
+  ],
+  "variedades": [
+    "Brócoli IQF",
+    "Coliflor IQF",
+    "Romanesco IQF",
+    "Kale y espinaca",
+    "Mezclas de vegetales",
+    "Brócoli orgánico",
+    "Brócoli listo para consumir (RTE)"
+  ],
+  "formatos": [
+    "Granel de 5 a 500 kg",
+    "Retail de 150 g a 2,5 kg (bolsa con cierre, pillow, doypack)",
+    "Contenedor refrigerado de 40 pies"
+  ],
+  "temporada": "Todo el año",
+  "partidas": [
+    {
+      "codigo": "0710.80",
+      "descripcion": "Otras hortalizas congeladas, incluido el brócoli"
+    },
+    {
+      "codigo": "0704.90",
+      "descripcion": "Brócoli fresco"
+    }
+  ],
+  "datos": [
+    {
+      "valor": "235,3 M$",
+      "etiqueta": "exportados en 2025 (116.834 t)",
+      "fuente": "https://www.agricultura.gob.ec/gobierno-del-presidente-daniel-noboa-impulsa-la-diversificacion-agricola-para-ampliar-la-oferta-exportable-del-ecuador/"
+    },
+    {
+      "valor": "204,5 M$",
+      "etiqueta": "exportados en 2024 (106.892 t)",
+      "fuente": "https://www.agricultura.gob.ec/gobierno-del-presidente-daniel-noboa-impulsa-la-diversificacion-agricola-para-ampliar-la-oferta-exportable-del-ecuador/"
+    }
+  ],
+  "requisitosUE": [
+    "Cumplimiento de los límites máximos de residuos de plaguicidas del Reglamento (CE) 396/2005",
+    "Límites de contaminantes del Reglamento (UE) 2023/915",
+    "Sistema HACCP y trazabilidad conforme a los Reglamentos (CE) 852/2004 y 178/2002",
+    "Cadena de frío continua hasta destino",
+    "Prueba de origen para aplicar la preferencia arancelaria del Acuerdo Comercial UE-Ecuador",
+    "Para producto orgánico: certificado de inspección en TRACES y certificadora reconocida para Ecuador"
+  ],
+  "productores": [
+    {
+      "nombre": "Provefrut",
+      "razonSocial": "Provefrut S.A.",
+      "tipo": "exportador",
+      "ciudad": "Latacunga",
+      "provincia": "Cotopaxi",
+      "descripcion": "Procesadora y exportadora de vegetales congelados con planta en Cotopaxi. Ofrece brócoli, coliflor, romanesco, kale, espinaca y mezclas, en línea convencional, orgánica, RTE y kosher.",
+      "productos": [
+        "Brócoli IQF",
+        "Coliflor",
+        "Romanesco",
+        "Kale",
+        "Espinaca",
+        "Mezclas"
+      ],
+      "certificaciones": [],
+      "email": "info@provefrut.com",
+      "telefono": null,
+      "web": "https://www.provefrut.com/es_ES/",
+      "fuente": "https://www.provefrut.com/es_ES/contactos/"
+    },
+    {
+      "nombre": "Procongelados",
+      "razonSocial": null,
+      "tipo": "exportador",
+      "ciudad": "Machachi",
+      "provincia": "Pichincha",
+      "descripcion": "Planta de vegetales congelados en Machachi, del grupo Provefrut. Produce brócoli IQF y brócoli listo para consumir para Japón y otros mercados, además de purés de brócoli, coliflor, espinaca y kale.",
+      "productos": [
+        "Brócoli IQF",
+        "Brócoli RTE",
+        "Purés de vegetales"
+      ],
+      "certificaciones": [],
+      "email": "informacion@procongelados.com",
+      "telefono": "+593 2 367 2712",
+      "web": "https://www.provefrut.com/es_ES/procongelados/",
+      "fuente": "https://www.provefrut.com/es_ES/procongelados/"
+    },
+    {
+      "nombre": "Ecofroz",
+      "razonSocial": "Ecofroz S.A.",
+      "tipo": "exportador",
+      "ciudad": "Machachi",
+      "provincia": "Pichincha",
+      "descripcion": "Exporta brócoli, coliflor y romanesco congelados IQF desde su planta de Machachi. Declara producto libre de residuos de plaguicidas, activo desde 1995 y miembro del grupo japonés Air Water.",
+      "productos": [
+        "Brócoli IQF",
+        "Coliflor IQF",
+        "Romanesco IQF"
+      ],
+      "certificaciones": [],
+      "email": "ecofroz@ecofroz.com",
+      "telefono": "+593 2 231 6293",
+      "web": "https://www.ecofroz.com/",
+      "fuente": "https://www.ecofroz.com/contact-us"
+    },
+    {
+      "nombre": "Nova Alimentos",
+      "razonSocial": "Nova Alimentos S.A.",
+      "tipo": "productor-exportador",
+      "ciudad": "Lasso",
+      "provincia": "Cotopaxi",
+      "descripcion": "Cultiva y procesa vegetales IQF en su planta de Lasso, con capacidad de 24.000 t al año. Exporta brócoli y coliflor, sobre todo a Japón, y también a Estados Unidos, Alemania y Emiratos Árabes.",
+      "productos": [
+        "Brócoli IQF",
+        "Coliflor IQF"
+      ],
+      "certificaciones": [
+        "BRCGS",
+        "BASC",
+        "GLOBAL G.A.P",
+        "USDA Organic",
+        "HACCP",
+        "PCNA"
+      ],
+      "email": null,
+      "telefono": "+593 3 271 9090",
+      "web": "https://www.nova.com.ec/en",
+      "fuente": "https://www.nova.com.ec/en/contactos"
+    },
+    {
+      "nombre": "Ecualimfood",
+      "razonSocial": "Alimentos Saludables Ecuador Ecualimfood S.A.",
+      "tipo": "productor-exportador",
+      "ciudad": "Latacunga",
+      "provincia": "Cotopaxi",
+      "descripcion": "Fundada en Latacunga en 2014. Cultiva, procesa y exporta brócoli, coliflor y espinaca IQF, además de plántula. Declara certificación orgánica USDA avalada por Kiwa BCS.",
+      "productos": [
+        "Brócoli IQF",
+        "Coliflor IQF",
+        "Espinaca IQF",
+        "Plántula"
+      ],
+      "certificaciones": [
+        "USDA Organic"
+      ],
+      "email": null,
+      "telefono": "+1 917 710 6797",
+      "web": "https://ecualimfood.ec/",
+      "fuente": "https://ecualimfood.ec/"
+    },
+    {
+      "nombre": "Ecutropic",
+      "razonSocial": null,
+      "tipo": "exportador",
+      "ciudad": "Quito",
+      "provincia": "Pichincha",
+      "descripcion": "Exportador de alimentos ecuatorianos a Europa con oficinas en Madrid y Quito. Su catálogo incluye brócoli, maíz dulce y romanesco IQF de la Sierra, además de fruta, mariscos y cacao, con marca blanca.",
+      "productos": [
+        "Brócoli IQF",
+        "Romanesco IQF",
+        "Maíz dulce",
+        "Hortalizas IQF"
+      ],
+      "certificaciones": [],
+      "email": "hello@ecutropic.com",
+      "telefono": null,
+      "web": "https://ecutropic.com/en",
+      "fuente": "https://ecutropic.com/en"
+    }
+  ]
+}

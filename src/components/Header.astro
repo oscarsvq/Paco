@@ -1,0 +1,89 @@
+---
+import Icono from '@/components/Icono.astro';
+import Marca from '@/components/Marca.astro';
+import { nav, site } from '@/data/site';
+
+const actual = Astro.url.pathname.replace(/(\.html)?\/?$/, '');
+const esActual = (href: string): boolean => actual === href || actual.startsWith(`${href}/`);
+---
+
+{
+  site.aviso && (
+    <p class="bg-tinta px-4 py-2 text-center text-[0.9rem] leading-snug text-white">
+      Propuesta independiente, no es la web oficial del Consulado
+    </p>
+  )
+}
+<header class="sobre-sol sticky top-0 z-40 bg-sol text-tinta">
+  <div class="wrap flex h-16 items-center justify-between gap-4 lg:h-[4.75rem]">
+    <a href="/" aria-label="Cámara de Comercio, Consulado del Ecuador. Ir al inicio"><Marca /></a>
+
+    <nav aria-label="Principal" class="hidden md:block">
+      <ul class="flex items-center gap-6 lg:gap-9">
+        {
+          nav.map(({ href, label }) => (
+            <li>
+              <a
+                href={href}
+                aria-current={esActual(href) ? 'page' : undefined}
+                class="inline-flex min-h-11 items-center font-semibold decoration-2 underline-offset-8 hover:underline aria-[current=page]:underline"
+              >
+                {label}
+              </a>
+            </li>
+          ))
+        }
+      </ul>
+    </nav>
+
+    <button
+      type="button"
+      class="-mr-2 inline-flex size-12 items-center justify-center rounded-pieza md:hidden"
+      aria-expanded="false"
+      aria-controls="menu-movil"
+      data-menu-boton
+    >
+      <span class="sr-only" data-menu-etiqueta>Abrir menú</span>
+      <Icono nombre="menu" class="size-7 [[aria-expanded=true]>&]:hidden" />
+      <Icono nombre="cerrar" class="hidden size-7 [[aria-expanded=true]>&]:block" />
+    </button>
+  </div>
+
+  <nav id="menu-movil" aria-label="Principal" class="border-t border-tinta/20 md:hidden" data-menu-panel hidden>
+    <ul class="wrap py-3">
+      {
+        nav.map(({ href, label }) => (
+          <li>
+            <a
+              href={href}
+              aria-current={esActual(href) ? 'page' : undefined}
+              class="flex min-h-14 items-center text-[1.35rem] font-bold decoration-2 underline-offset-8 aria-[current=page]:underline"
+            >
+              {label}
+            </a>
+          </li>
+        ))
+      }
+    </ul>
+  </nav>
+</header>
+
+<script>
+  const boton = document.querySelector<HTMLButtonElement>('[data-menu-boton]')!;
+  const panel = document.querySelector<HTMLElement>('[data-menu-panel]')!;
+  const etiqueta = boton.querySelector<HTMLElement>('[data-menu-etiqueta]')!;
+
+  const fijar = (abierto: boolean): void => {
+    boton.setAttribute('aria-expanded', String(abierto));
+    panel.hidden = !abierto;
+    etiqueta.textContent = abierto ? 'Cerrar menú' : 'Abrir menú';
+  };
+
+  boton.addEventListener('click', () => fijar(boton.getAttribute('aria-expanded') !== 'true'));
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && !panel.hidden) {
+      fijar(false);
+      boton.focus();
+    }
+  });
+</script>

@@ -1,0 +1,145 @@
+---
+import type { GetStaticPaths } from 'astro';
+import { Picture } from 'astro:assets';
+import Altitud from '@/components/Altitud.astro';
+import CopiarCorreo from '@/components/CopiarCorreo.astro';
+import FichaProductor from '@/components/FichaProductor.astro';
+import Migas from '@/components/Migas.astro';
+import { obtenerProductos, type Producto } from '@/data/catalogo';
+import { foto } from '@/data/fotos';
+import { anclaDe, CATEGORIA } from '@/data/guia';
+import { site } from '@/data/site';
+import Base from '@/layouts/Base.astro';
+
+export const getStaticPaths = (async () => {
+  const productos = await obtenerProductos();
+  return productos.map((producto, i) => ({
+    params: { id: producto.id },
+    props: { producto, siguiente: productos[(i + 1) % productos.length]! },
+  }));
+}) satisfies GetStaticPaths;
+
+interface Props {
+  producto: Producto;
+  siguiente: Producto;
+}
+const { producto, siguiente } = Astro.props;
+const { id, data } = producto;
+const { src, alt } = foto(id);
+const url = (ruta: string): string => new URL(ruta, Astro.site).href;
+const categoria = CATEGORIA[id]!;
+---
+
+<Base
+  title={`${data.nombre}: productores y exportadores de Ecuador`}
+  description={`${data.resumen} ${data.productores.length} contactos con correo, teléfono y web.`}
+  ogImage={src}
+  jsonLd={[
+    {
+      '@type': 'BreadcrumbList',
+      itemListElement: [
+        { '@type': 'ListItem', position: 1, name: 'Inicio', item: url('/') },
+        { '@type': 'ListItem', position: 2, name: 'Productos', item: url('/productos') },
+        { '@type': 'ListItem', position: 3, name: data.nombre, item: url(`/productos/${id}`) },
+      ],
+    },
+    {
+      '@type': 'ItemList',
+      name: `Productores y exportadores de ${data.nombre.toLowerCase()} de Ecuador`,
+      itemListElement: data.productores.map((p, i) => ({
+        '@type': 'ListItem',
+        position: i + 1,
+        item: {
+          '@type': 'Organization',
+          name: p.nombre,
+          ...(p.web && { url: p.web }),
+          ...(p.email && { email: p.email }),
+          ...(p.telefono && { telephone: p.telefono }),
+          address: { '@type': 'PostalAddress', addressCountry: 'EC', ...(p.ciudad && { addressLocality: p.ciudad }), ...(p.provincia && { addressRegion: p.provincia }) },
+        },
+      })),
+    },
+  ]}
+>
+  <section class="sobre-sol bg-sol lg:grid lg:min-h-[30rem] lg:grid-cols-2">
+    <div class="px-4 pt-6 pb-9 sm:px-8 lg:flex lg:flex-col lg:justify-between lg:py-10 lg:pr-12 lg:pl-[max(3rem,calc((100vw-1280px)/2+3rem))]">
+      <Migas items={[{ label: 'Productos', href: '/productos' }, { label: data.nombreCorto }]} />
+      <div class="mt-6">
+        <h1 class="titular hyphens-auto lg:text-[clamp(2.8rem,4.3vw,4.4rem)]">{data.nombre}</h1>
+        <p class="mt-4 max-w-lg text-[1.15rem] leading-relaxed">{data.resumen}</p>
+        <a href="#productores" class="boton-tinta mt-6">Ver {data.productores.length} contactos</a>
+      </div>
+    </div>
+    <div class="relative aspect-[4/3] sm:aspect-[2/1] lg:aspect-auto">
+      <Picture src={src} alt={alt} formats={['avif', 'webp']} widths={[480, 800, 1200, 1600]} sizes="(min-width: 1024px) 50vw, 100vw" priority pictureAttributes={{ class: 'absolute inset-0' }} class="size-full object-cover" style={`view-transition-name: foto-${id}`} />
+    </div>
+  </section>
+
+  <section id="productores" class="pt-12 lg:pt-20">
+    <div class="wrap">
+      <h2 class="seccion-titulo">Quién lo produce y lo exporta</h2>
+      <p class="mt-3 text-gris">Datos publicados por cada empresa, comprobados el {site.comprobado}.</p>
+      <ul class="mt-4 divide-y divide-linea">
+        {data.productores.map((p) => <li><FichaProductor productor={p} asunto={data.nombreCorto} /></li>)}
+      </ul>
+    </div>
+  </section>
+
+  <section class="seccion mt-10 bg-niebla lg:mt-16">
+    <div class="wrap grid gap-x-16 gap-y-12 lg:grid-cols-[minmax(0,7fr)_minmax(0,5fr)]">
+      <div>
+        <h2 class="seccion-titulo">Lo que conviene saber antes de pedir precio</h2>
+        <div class="mt-5 max-w-[65ch] space-y-4">{data.descripcion.map((p) => <p>{p}</p>)}</div>
+        <dl class="mt-8 divide-y divide-linea border-y border-linea">
+          {
+            [
+              ['Variedades', data.variedades.join(', ')],
+              ['Formatos', data.formatos.join(', ')],
+              ['Temporada', data.temporada],
+              ['Provincias', data.provincias.join(', ')],
+            ]
+              .filter(([, valor]) => valor)
+              .map(([campo, valor]) => (
+                <div class="grid gap-x-6 py-3.5 sm:grid-cols-[9rem_1fr]">
+                  <dt class="font-semibold">{campo}</dt>
+                  <dd>{valor}</dd>
+                </div>
+              ))
+          }
+          <div class="grid gap-x-6 py-3.5 sm:grid-cols-[9rem_1fr]">
+            <dt class="font-semibold">Partida arancelaria</dt>
+            <dd>{data.partidas.map(({ codigo, descripcion }) => <span class="block"><strong class="tabular-nums">{codigo}</strong> {descripcion}</span>)}</dd>
+          </div>
+        </dl>
+      </div>
+      <div class="space-y-10">
+        {data.altitud && <Altitud min={data.altitud.min} max={data.altitud.max} />}
+        {
+          data.datos.length > 0 && (
+            <dl class="space-y-4">
+              {data.datos.map(({ valor, etiqueta, fuente }) => (
+                <div class="flex flex-col-reverse">
+                  <dt>{etiqueta} <a href={fuente} rel="noopener external" class="enlace text-[0.95rem] font-medium">Fuente<span class="sr-only"> de «{etiqueta}»</span></a></dt>
+                  <dd class="bloque-titulo">{valor}</dd>
+                </div>
+              ))}
+            </dl>
+          )
+        }
+        <div>
+          <h3 class="bloque-titulo">Para entrar en la UE</h3>
+          <ul class="lista mt-3">{data.requisitosUE.map((r) => <li>{r}</li>)}</ul>
+          <a href={`/como-importar#${anclaDe(categoria)}`} class="enlace mt-4 inline-flex min-h-11 items-center">Controles para {categoria.toLowerCase()}</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <nav aria-label="Siguiente producto" class="sobre-oscuro bg-oceano text-white">
+    <a href={`/productos/${siguiente.id}`} class="wrap group flex min-h-32 flex-col justify-center py-8">
+      <span class="text-white/85">Siguiente producto</span>
+      <span class="seccion-titulo decoration-3 underline-offset-8 group-hover:underline">{siguiente.data.nombre}</span>
+    </a>
+  </nav>
+  <CopiarCorreo />
+</Base>

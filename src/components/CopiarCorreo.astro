@@ -1,0 +1,24 @@
+<p class="pointer-events-none fixed inset-x-4 bottom-5 z-50 mx-auto w-fit max-w-full rounded-pieza bg-tinta px-5 py-3 font-semibold text-white opacity-0 transition-opacity" role="status" data-aviso></p>
+
+<script>
+  const aviso = document.querySelector<HTMLElement>('[data-aviso]')!;
+  let temporizador = 0;
+
+  if (navigator.clipboard) {
+    document.querySelectorAll<HTMLButtonElement>('[data-copiar]').forEach((boton) => {
+      boton.hidden = false;
+      boton.addEventListener('click', async () => {
+        const correo = boton.dataset.copiar!;
+        try {
+          await navigator.clipboard.writeText(correo);
+          aviso.textContent = 'Correo copiado';
+        } catch {
+          aviso.textContent = `No se ha podido copiar. Selecciona ${correo} a mano.`;
+        }
+        aviso.classList.remove('opacity-0');
+        clearTimeout(temporizador);
+        temporizador = window.setTimeout(() => aviso.classList.add('opacity-0'), 2500);
+      });
+    });
+  }
+</script>
